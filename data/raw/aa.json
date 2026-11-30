@@ -6,7 +6,7 @@
   "method": "api",
   "homeIpRecommended": false
  },
- "fetchedAt": "2026-11-27T12:51:58.671Z",
+ "fetchedAt": "2026-11-30T13:46:00.982Z",
  "deals": [
   {
    "source": "aa",
@@ -34,7 +34,7 @@
    "note": null,
    "derivativeId": 25553,
    "capCode": "BMX320MS 5EXTA4 6",
-   "fetchedAt": "2026-11-27T12:50:58.721Z"
+   "fetchedAt": "2026-11-30T13:45:00.991Z"
   },
   {
    "source": "aa",
@@ -62,7 +62,7 @@
    "note": null,
    "derivativeId": 25553,
    "capCode": "BMX320MS 5EXTA4 6",
-   "fetchedAt": "2026-11-27T12:50:59.081Z"
+   "fetchedAt": "2026-11-30T13:45:01.371Z"
   },
   {
    "source": "aa",
@@ -90,7 +90,7 @@
    "note": null,
    "derivativeId": 25553,
    "capCode": "BMX320MS 5EXTA4 6",
-   "fetchedAt": "2026-11-27T12:50:59.419Z"
+   "fetchedAt": "2026-11-30T13:45:01.717Z"
   },
   {
    "source": "aa",
@@ -118,7 +118,7 @@
    "note": null,
    "derivativeId": 25553,
    "capCode": "BMX320MS 5EXTA4 6",
-   "fetchedAt": "2026-11-27T12:50:59.755Z"
+   "fetchedAt": "2026-11-30T13:45:02.060Z"
   },
   {
    "source": "aa",
@@ -146,7 +146,7 @@
    "note": null,
    "derivativeId": 25553,
    "capCode": "BMX320MS 5EXTA4 6",
-   "fetchedAt": "2026-11-27T12:51:00.141Z"
+   "fetchedAt": "2026-11-30T13:45:02.399Z"
   },
   {
    "source": "aa",
@@ -174,7 +174,7 @@
    "note": null,
    "derivativeId": 25553,
    "capCode": "BMX320MS 5EXTA4 6",
-   "fetchedAt": "2026-11-27T12:51:00.475Z"
+   "fetchedAt": "2026-11-30T13:45:02.746Z"
   },
   {
    "source": "aa",
@@ -202,35 +202,7 @@
    "note": null,
    "derivativeId": 26777,
    "capCode": "VOX620PBE5EPTA4 4",
-   "fetchedAt": "2026-11-27T12:51:02.126Z"
-  },
-  {
-   "source": "aa",
-   "modelId": "volvo-xc60",
-   "url": "https://www.theaa.com/leasing/cars/volvo/xc60/2-0-b5p-plus-dark-5dr-awd-geartronic-107434",
-   "make": "Volvo",
-   "model": "XC60",
-   "derivative": "2.0 B5P Plus Dark 5dr AWD Geartronic",
-   "trim": null,
-   "siteModel": "Xc60 Estate",
-   "fuel": "mhev",
-   "engine": "2.0",
-   "powerHp": null,
-   "transmission": "auto",
-   "drive": "awd",
-   "termMonths": 24,
-   "initialMonths": 1,
-   "annualMileage": 10000,
-   "monthlyIncVat": 649.44,
-   "initialPaymentIncVat": 649.44,
-   "fees": 0,
-   "stock": "stock",
-   "delivery": "2-4 weeks delivery",
-   "options": [],
-   "note": null,
-   "derivativeId": 26795,
-   "capCode": "VOX620PD 5EPTA4 4",
-   "fetchedAt": "2026-11-27T12:51:02.383Z"
+   "fetchedAt": "2026-11-30T13:45:04.407Z"
   },
   {
    "source": "aa",
@@ -258,7 +230,7 @@
    "note": null,
    "derivativeId": 26777,
    "capCode": "VOX620PBE5EPTA4 4",
-   "fetchedAt": "2026-11-27T12:51:02.498Z"
+   "fetchedAt": "2026-11-30T13:45:04.771Z"
   },
   {
    "source": "aa",
@@ -275,10 +247,10 @@
    "transmission": "auto",
    "drive": "awd",
    "termMonths": 24,
-   "initialMonths": 3,
+   "initialMonths": 1,
    "annualMileage": 10000,
-   "monthlyIncVat": 595.16,
-   "initialPaymentIncVat": 1785.49,
+   "monthlyIncVat": 649.44,
+   "initialPaymentIncVat": 649.44,
    "fees": 0,
    "stock": "stock",
    "delivery": "2-4 weeks delivery",
@@ -286,7 +258,7 @@
    "note": null,
    "derivativeId": 26795,
    "capCode": "VOX620PD 5EPTA4 4",
-   "fetchedAt": "2026-11-27T12:51:02.746Z"
+   "fetchedAt": "2026-11-30T13:45:04.778Z"
   },
   {
    "source": "aa",
@@ -314,7 +286,35 @@
    "note": null,
    "derivativeId": 26777,
    "capCode": "VOX620PBE5EPTA4 4",
-   "fetchedAt": "2026-11-27T12:51:02.839Z"
+   "fetchedAt": "2026-11-30T13:45:05.111Z"
+  },
+  {
+   "source": "aa",
+   "modelId": "volvo-xc60",
+   "url": "https://www.theaa.com/leasing/cars/volvo/xc60/2-0-b5p-plus-dark-5dr-awd-geartronic-107434",
+   "make": "Volvo",
+   "model": "XC60",
+   "derivative": "2.0 B5P Plus Dark 5dr AWD Geartronic",
+   "trim": null,
+   "siteModel": "Xc60 Estate",
+   "fuel": "mhev",
+   "engine": "2.0",
+   "powerHp": null,
+   "transmission": "auto",
+   "drive": "awd",
+   "termMonths": 24,
+   "initialMonths": 3,
+   "annualMileage": 10000,
+   "monthlyIncVat": 595.16,
+   "initialPaymentIncVat": 1785.49,
+   "fees": 0,
+   "stock": "stock",
+   "delivery": "2-4 weeks delivery",
+   "options": [],
+   "note": null,
+   "derivativeId": 26795,
+   "capCode": "VOX620PD 5EPTA4 4",
+   "fetchedAt": "2026-11-30T13:45:05.129Z"
   },
   {
    "source": "aa",
@@ -342,7 +342,7 @@
    "note": null,
    "derivativeId": 26795,
    "capCode": "VOX620PD 5EPTA4 4",
-   "fetchedAt": "2026-11-27T12:51:03.089Z"
+   "fetchedAt": "2026-11-30T13:45:05.474Z"
   },
   {
    "source": "aa",
@@ -370,7 +370,7 @@
    "note": null,
    "derivativeId": 26777,
    "capCode": "VOX620PBE5EPTA4 4",
-   "fetchedAt": "2026-11-27T12:51:03.181Z"
+   "fetchedAt": "2026-11-30T13:45:05.475Z"
   },
   {
    "source": "aa",
@@ -398,7 +398,7 @@
    "note": null,
    "derivativeId": 26795,
    "capCode": "VOX620PD 5EPTA4 4",
-   "fetchedAt": "2026-11-27T12:51:03.425Z"
+   "fetchedAt": "2026-11-30T13:45:05.812Z"
   },
   {
    "source": "aa",
@@ -426,7 +426,7 @@
    "note": null,
    "derivativeId": 26777,
    "capCode": "VOX620PBE5EPTA4 4",
-   "fetchedAt": "2026-11-27T12:51:03.521Z"
+   "fetchedAt": "2026-11-30T13:45:05.849Z"
   },
   {
    "source": "aa",
@@ -454,7 +454,7 @@
    "note": null,
    "derivativeId": 26795,
    "capCode": "VOX620PD 5EPTA4 4",
-   "fetchedAt": "2026-11-27T12:51:03.767Z"
+   "fetchedAt": "2026-11-30T13:45:06.158Z"
   },
   {
    "source": "aa",
@@ -482,7 +482,7 @@
    "note": null,
    "derivativeId": 26777,
    "capCode": "VOX620PBE5EPTA4 4",
-   "fetchedAt": "2026-11-27T12:51:03.872Z"
+   "fetchedAt": "2026-11-30T13:45:06.191Z"
   },
   {
    "source": "aa",
@@ -510,7 +510,7 @@
    "note": null,
    "derivativeId": 26795,
    "capCode": "VOX620PD 5EPTA4 4",
-   "fetchedAt": "2026-11-27T12:51:04.113Z"
+   "fetchedAt": "2026-11-30T13:45:06.492Z"
   },
   {
    "source": "aa",
@@ -538,7 +538,7 @@
    "note": null,
    "derivativeId": 26878,
    "capCode": "VOX620UTD5EPTA4 4",
-   "fetchedAt": "2026-11-27T12:51:04.230Z"
+   "fetchedAt": "2026-11-30T13:45:06.536Z"
   },
   {
    "source": "aa",
@@ -566,7 +566,7 @@
    "note": null,
    "derivativeId": 26983,
    "capCode": "VOX620PPD5EPTA4 4",
-   "fetchedAt": "2026-11-27T12:51:04.473Z"
+   "fetchedAt": "2026-11-30T13:45:06.860Z"
   },
   {
    "source": "aa",
@@ -594,7 +594,7 @@
    "note": null,
    "derivativeId": 26878,
    "capCode": "VOX620UTD5EPTA4 4",
-   "fetchedAt": "2026-11-27T12:51:04.594Z"
+   "fetchedAt": "2026-11-30T13:45:06.903Z"
   },
   {
    "source": "aa",
@@ -622,7 +622,7 @@
    "note": null,
    "derivativeId": 26983,
    "capCode": "VOX620PPD5EPTA4 4",
-   "fetchedAt": "2026-11-27T12:51:04.829Z"
+   "fetchedAt": "2026-11-30T13:45:07.206Z"
   },
   {
    "source": "aa",
@@ -650,7 +650,7 @@
    "note": null,
    "derivativeId": 26878,
    "capCode": "VOX620UTD5EPTA4 4",
-   "fetchedAt": "2026-11-27T12:51:04.968Z"
+   "fetchedAt": "2026-11-30T13:45:07.318Z"
   },
   {
    "source": "aa",
@@ -678,7 +678,7 @@
    "note": null,
    "derivativeId": 26983,
    "capCode": "VOX620PPD5EPTA4 4",
-   "fetchedAt": "2026-11-27T12:51:05.212Z"
+   "fetchedAt": "2026-11-30T13:45:07.548Z"
   },
   {
    "source": "aa",
@@ -706,7 +706,7 @@
    "note": null,
    "derivativeId": 26878,
    "capCode": "VOX620UTD5EPTA4 4",
-   "fetchedAt": "2026-11-27T12:51:05.300Z"
+   "fetchedAt": "2026-11-30T13:45:07.661Z"
   },
   {
    "source": "aa",
@@ -734,7 +734,7 @@
    "note": null,
    "derivativeId": 26983,
    "capCode": "VOX620PPD5EPTA4 4",
-   "fetchedAt": "2026-11-27T12:51:05.565Z"
+   "fetchedAt": "2026-11-30T13:45:07.887Z"
   },
   {
    "source": "aa",
@@ -762,7 +762,7 @@
    "note": null,
    "derivativeId": 26878,
    "capCode": "VOX620UTD5EPTA4 4",
-   "fetchedAt": "2026-11-27T12:51:05.635Z"
+   "fetchedAt": "2026-11-30T13:45:08.001Z"
   },
   {
    "source": "aa",
@@ -790,7 +790,7 @@
    "note": null,
    "derivativeId": 26983,
    "capCode": "VOX620PPD5EPTA4 4",
-   "fetchedAt": "2026-11-27T12:51:05.902Z"
+   "fetchedAt": "2026-11-30T13:45:08.225Z"
   },
   {
    "source": "aa",
@@ -818,7 +818,7 @@
    "note": null,
    "derivativeId": 26878,
    "capCode": "VOX620UTD5EPTA4 4",
-   "fetchedAt": "2026-11-27T12:51:05.972Z"
+   "fetchedAt": "2026-11-30T13:45:08.337Z"
   },
   {
    "source": "aa",
@@ -846,7 +846,7 @@
    "note": null,
    "derivativeId": 26983,
    "capCode": "VOX620PPD5EPTA4 4",
-   "fetchedAt": "2026-11-27T12:51:06.251Z"
+   "fetchedAt": "2026-11-30T13:45:08.562Z"
   },
   {
    "source": "aa",
@@ -876,7 +876,7 @@
    "note": null,
    "derivativeId": 27434,
    "capCode": "VOX6203PD5EXTA4 4",
-   "fetchedAt": "2026-11-27T12:51:06.321Z"
+   "fetchedAt": "2026-11-30T13:45:08.718Z"
   },
   {
    "source": "aa",
@@ -904,7 +904,7 @@
    "note": null,
    "derivativeId": 26879,
    "capCode": "VOX620CRE5EPTA4 4",
-   "fetchedAt": "2026-11-27T12:51:06.625Z"
+   "fetchedAt": "2026-11-30T13:45:08.904Z"
   },
   {
    "source": "aa",
@@ -934,7 +934,7 @@
    "note": null,
    "derivativeId": 27434,
    "capCode": "VOX6203PD5EXTA4 4",
-   "fetchedAt": "2026-11-27T12:51:06.665Z"
+   "fetchedAt": "2026-11-30T13:45:09.059Z"
   },
   {
    "source": "aa",
@@ -962,7 +962,7 @@
    "note": null,
    "derivativeId": 26879,
    "capCode": "VOX620CRE5EPTA4 4",
-   "fetchedAt": "2026-11-27T12:51:06.973Z"
+   "fetchedAt": "2026-11-30T13:45:09.250Z"
   },
   {
    "source": "aa",
@@ -992,7 +992,7 @@
    "note": null,
    "derivativeId": 27434,
    "capCode": "VOX6203PD5EXTA4 4",
-   "fetchedAt": "2026-11-27T12:51:07.002Z"
+   "fetchedAt": "2026-11-30T13:45:09.435Z"
   },
   {
    "source": "aa",
@@ -1020,7 +1020,7 @@
    "note": null,
    "derivativeId": 26879,
    "capCode": "VOX620CRE5EPTA4 4",
-   "fetchedAt": "2026-11-27T12:51:07.324Z"
+   "fetchedAt": "2026-11-30T13:45:09.589Z"
   },
   {
    "source": "aa",
@@ -1050,7 +1050,7 @@
    "note": null,
    "derivativeId": 27434,
    "capCode": "VOX6203PD5EXTA4 4",
-   "fetchedAt": "2026-11-27T12:51:07.338Z"
+   "fetchedAt": "2026-11-30T13:45:09.774Z"
   },
   {
    "source": "aa",
@@ -1078,7 +1078,7 @@
    "note": null,
    "derivativeId": 26879,
    "capCode": "VOX620CRE5EPTA4 4",
-   "fetchedAt": "2026-11-27T12:51:07.662Z"
+   "fetchedAt": "2026-11-30T13:45:09.942Z"
   },
   {
    "source": "aa",
@@ -1108,7 +1108,7 @@
    "note": null,
    "derivativeId": 27434,
    "capCode": "VOX6203PD5EXTA4 4",
-   "fetchedAt": "2026-11-27T12:51:07.676Z"
+   "fetchedAt": "2026-11-30T13:45:10.112Z"
   },
   {
    "source": "aa",
@@ -1136,7 +1136,7 @@
    "note": null,
    "derivativeId": 26879,
    "capCode": "VOX620CRE5EPTA4 4",
-   "fetchedAt": "2026-11-27T12:51:08.007Z"
+   "fetchedAt": "2026-11-30T13:45:10.281Z"
   },
   {
    "source": "aa",
@@ -1166,7 +1166,7 @@
    "note": null,
    "derivativeId": 27434,
    "capCode": "VOX6203PD5EXTA4 4",
-   "fetchedAt": "2026-11-27T12:51:08.008Z"
+   "fetchedAt": "2026-11-30T13:45:10.451Z"
   },
   {
    "source": "aa",
@@ -1194,7 +1194,7 @@
    "note": null,
    "derivativeId": 26879,
    "capCode": "VOX620CRE5EPTA4 4",
-   "fetchedAt": "2026-11-27T12:51:08.341Z"
+   "fetchedAt": "2026-11-30T13:45:10.615Z"
   },
   {
    "source": "aa",
@@ -1222,7 +1222,7 @@
    "note": null,
    "derivativeId": 26880,
    "capCode": "VOX620BEU5EPTA4 4",
-   "fetchedAt": "2026-11-27T12:51:08.361Z"
+   "fetchedAt": "2026-11-30T13:45:10.824Z"
   },
   {
    "source": "aa",
@@ -1250,7 +1250,7 @@
    "note": null,
    "derivativeId": 26881,
    "capCode": "VOX620UTB5EPTA4 4",
-   "fetchedAt": "2026-11-27T12:51:08.686Z"
+   "fetchedAt": "2026-11-30T13:45:10.961Z"
   },
   {
    "source": "aa",
@@ -1278,7 +1278,7 @@
    "note": null,
    "derivativeId": 26880,
    "capCode": "VOX620BEU5EPTA4 4",
-   "fetchedAt": "2026-11-27T12:51:08.706Z"
+   "fetchedAt": "2026-11-30T13:45:11.168Z"
   },
   {
    "source": "aa",
@@ -1306,7 +1306,7 @@
    "note": null,
    "derivativeId": 26881,
    "capCode": "VOX620UTB5EPTA4 4",
-   "fetchedAt": "2026-11-27T12:51:09.039Z"
+   "fetchedAt": "2026-11-30T13:45:11.364Z"
   },
   {
    "source": "aa",
@@ -1334,35 +1334,7 @@
    "note": null,
    "derivativeId": 26880,
    "capCode": "VOX620BEU5EPTA4 4",
-   "fetchedAt": "2026-11-27T12:51:09.040Z"
-  },
-  {
-   "source": "aa",
-   "modelId": "volvo-xc60",
-   "url": "https://www.theaa.com/leasing/cars/volvo/xc60/2-0-b5p-ultra-black-edition-5dr-awd-geartronic-107435",
-   "make": "Volvo",
-   "model": "XC60",
-   "derivative": "2.0 B5P Ultra Black Edition 5dr AWD Geartronic",
-   "trim": null,
-   "siteModel": "Xc60 Estate",
-   "fuel": "mhev",
-   "engine": "2.0",
-   "powerHp": null,
-   "transmission": "auto",
-   "drive": "awd",
-   "termMonths": 36,
-   "initialMonths": 3,
-   "annualMileage": 10000,
-   "monthlyIncVat": 784.07,
-   "initialPaymentIncVat": 2352.2,
-   "fees": 299,
-   "stock": "factory",
-   "delivery": null,
-   "options": [],
-   "note": null,
-   "derivativeId": 26880,
-   "capCode": "VOX620BEU5EPTA4 4",
-   "fetchedAt": "2026-11-27T12:51:09.373Z"
+   "fetchedAt": "2026-11-30T13:45:11.504Z"
   },
   {
    "source": "aa",
@@ -1390,7 +1362,7 @@
    "note": null,
    "derivativeId": 26881,
    "capCode": "VOX620UTB5EPTA4 4",
-   "fetchedAt": "2026-11-27T12:51:09.394Z"
+   "fetchedAt": "2026-11-30T13:45:11.756Z"
   },
   {
    "source": "aa",
@@ -1406,11 +1378,11 @@
    "powerHp": null,
    "transmission": "auto",
    "drive": "awd",
-   "termMonths": 48,
-   "initialMonths": 1,
+   "termMonths": 36,
+   "initialMonths": 3,
    "annualMileage": 10000,
-   "monthlyIncVat": 756.8,
-   "initialPaymentIncVat": 756.8,
+   "monthlyIncVat": 784.07,
+   "initialPaymentIncVat": 2352.2,
    "fees": 299,
    "stock": "factory",
    "delivery": null,
@@ -1418,7 +1390,7 @@
    "note": null,
    "derivativeId": 26880,
    "capCode": "VOX620BEU5EPTA4 4",
-   "fetchedAt": "2026-11-27T12:51:09.710Z"
+   "fetchedAt": "2026-11-30T13:45:11.850Z"
   },
   {
    "source": "aa",
@@ -1446,7 +1418,7 @@
    "note": null,
    "derivativeId": 26881,
    "capCode": "VOX620UTB5EPTA4 4",
-   "fetchedAt": "2026-11-27T12:51:09.745Z"
+   "fetchedAt": "2026-11-30T13:45:12.092Z"
   },
   {
    "source": "aa",
@@ -1463,10 +1435,10 @@
    "transmission": "auto",
    "drive": "awd",
    "termMonths": 48,
-   "initialMonths": 3,
+   "initialMonths": 1,
    "annualMileage": 10000,
-   "monthlyIncVat": 726.53,
-   "initialPaymentIncVat": 2179.58,
+   "monthlyIncVat": 756.8,
+   "initialPaymentIncVat": 756.8,
    "fees": 299,
    "stock": "factory",
    "delivery": null,
@@ -1474,7 +1446,7 @@
    "note": null,
    "derivativeId": 26880,
    "capCode": "VOX620BEU5EPTA4 4",
-   "fetchedAt": "2026-11-27T12:51:10.044Z"
+   "fetchedAt": "2026-11-30T13:45:12.185Z"
   },
   {
    "source": "aa",
@@ -1502,7 +1474,63 @@
    "note": null,
    "derivativeId": 26881,
    "capCode": "VOX620UTB5EPTA4 4",
-   "fetchedAt": "2026-11-27T12:51:10.079Z"
+   "fetchedAt": "2026-11-30T13:45:12.428Z"
+  },
+  {
+   "source": "aa",
+   "modelId": "volvo-xc60",
+   "url": "https://www.theaa.com/leasing/cars/volvo/xc60/2-0-b5p-ultra-black-edition-5dr-awd-geartronic-107435",
+   "make": "Volvo",
+   "model": "XC60",
+   "derivative": "2.0 B5P Ultra Black Edition 5dr AWD Geartronic",
+   "trim": null,
+   "siteModel": "Xc60 Estate",
+   "fuel": "mhev",
+   "engine": "2.0",
+   "powerHp": null,
+   "transmission": "auto",
+   "drive": "awd",
+   "termMonths": 48,
+   "initialMonths": 3,
+   "annualMileage": 10000,
+   "monthlyIncVat": 726.53,
+   "initialPaymentIncVat": 2179.58,
+   "fees": 299,
+   "stock": "factory",
+   "delivery": null,
+   "options": [],
+   "note": null,
+   "derivativeId": 26880,
+   "capCode": "VOX620BEU5EPTA4 4",
+   "fetchedAt": "2026-11-30T13:45:12.519Z"
+  },
+  {
+   "source": "aa",
+   "modelId": "volvo-xc60",
+   "url": "https://www.theaa.com/leasing/cars/volvo/xc60/2-0-b5p-ultra-bright-5dr-awd-geartronic-107436",
+   "make": "Volvo",
+   "model": "XC60",
+   "derivative": "2.0 B5P Ultra Bright 5dr AWD Geartronic",
+   "trim": null,
+   "siteModel": "Xc60 Estate",
+   "fuel": "mhev",
+   "engine": "2.0",
+   "powerHp": null,
+   "transmission": "auto",
+   "drive": "awd",
+   "termMonths": 48,
+   "initialMonths": 3,
+   "annualMileage": 10000,
+   "monthlyIncVat": 715.94,
+   "initialPaymentIncVat": 2147.83,
+   "fees": 299,
+   "stock": "factory",
+   "delivery": null,
+   "options": [],
+   "note": null,
+   "derivativeId": 26881,
+   "capCode": "VOX620UTB5EPTA4 4",
+   "fetchedAt": "2026-11-30T13:45:12.763Z"
   },
   {
    "source": "aa",
@@ -1532,65 +1560,7 @@
    "note": null,
    "derivativeId": 26882,
    "capCode": "VOX620CRE5EXTA4 4",
-   "fetchedAt": "2026-11-27T12:51:10.387Z"
-  },
-  {
-   "source": "aa",
-   "modelId": "volvo-xc60",
-   "url": "https://www.theaa.com/leasing/cars/volvo/xc60/2-0-b5p-ultra-bright-5dr-awd-geartronic-107436",
-   "make": "Volvo",
-   "model": "XC60",
-   "derivative": "2.0 B5P Ultra Bright 5dr AWD Geartronic",
-   "trim": null,
-   "siteModel": "Xc60 Estate",
-   "fuel": "mhev",
-   "engine": "2.0",
-   "powerHp": null,
-   "transmission": "auto",
-   "drive": "awd",
-   "termMonths": 48,
-   "initialMonths": 3,
-   "annualMileage": 10000,
-   "monthlyIncVat": 715.94,
-   "initialPaymentIncVat": 2147.83,
-   "fees": 299,
-   "stock": "factory",
-   "delivery": null,
-   "options": [],
-   "note": null,
-   "derivativeId": 26881,
-   "capCode": "VOX620UTB5EPTA4 4",
-   "fetchedAt": "2026-11-27T12:51:10.418Z"
-  },
-  {
-   "source": "aa",
-   "modelId": "volvo-xc60",
-   "url": "https://www.theaa.com/leasing/cars/volvo/xc60/2-0-t6-350-phev-core-5dr-awd-geartronic",
-   "make": "Volvo",
-   "model": "XC60",
-   "derivative": "2.0 T6 [350] PHEV Core 5dr AWD Geartronic",
-   "trim": null,
-   "siteModel": "Xc60 Estate",
-   "fuel": "phev",
-   "engine": "2.0",
-   "powerHp": null,
-   "transmission": "auto",
-   "drive": "awd",
-   "termMonths": 24,
-   "initialMonths": 3,
-   "annualMileage": 10000,
-   "monthlyIncVat": 1637.53,
-   "initialPaymentIncVat": 4912.6,
-   "fees": 299,
-   "stock": "factory",
-   "delivery": null,
-   "options": [
-    "350"
-   ],
-   "note": null,
-   "derivativeId": 26882,
-   "capCode": "VOX620CRE5EXTA4 4",
-   "fetchedAt": "2026-11-27T12:51:10.737Z"
+   "fetchedAt": "2026-11-30T13:45:12.861Z"
   },
   {
    "source": "aa",
@@ -1620,7 +1590,7 @@
    "note": null,
    "derivativeId": 26883,
    "capCode": "VOX620PD 5EXTA4 4",
-   "fetchedAt": "2026-11-27T12:51:10.761Z"
+   "fetchedAt": "2026-11-30T13:45:13.106Z"
   },
   {
    "source": "aa",
@@ -1636,11 +1606,11 @@
    "powerHp": null,
    "transmission": "auto",
    "drive": "awd",
-   "termMonths": 36,
-   "initialMonths": 1,
+   "termMonths": 24,
+   "initialMonths": 3,
    "annualMileage": 10000,
-   "monthlyIncVat": 1376.86,
-   "initialPaymentIncVat": 1376.86,
+   "monthlyIncVat": 1637.53,
+   "initialPaymentIncVat": 4912.6,
    "fees": 299,
    "stock": "factory",
    "delivery": null,
@@ -1650,7 +1620,7 @@
    "note": null,
    "derivativeId": 26882,
    "capCode": "VOX620CRE5EXTA4 4",
-   "fetchedAt": "2026-11-27T12:51:11.076Z"
+   "fetchedAt": "2026-11-30T13:45:13.203Z"
   },
   {
    "source": "aa",
@@ -1680,7 +1650,7 @@
    "note": null,
    "derivativeId": 26883,
    "capCode": "VOX620PD 5EXTA4 4",
-   "fetchedAt": "2026-11-27T12:51:11.125Z"
+   "fetchedAt": "2026-11-30T13:45:13.450Z"
   },
   {
    "source": "aa",
@@ -1697,10 +1667,10 @@
    "transmission": "auto",
    "drive": "awd",
    "termMonths": 36,
-   "initialMonths": 3,
+   "initialMonths": 1,
    "annualMileage": 10000,
-   "monthlyIncVat": 1266.4,
-   "initialPaymentIncVat": 3799.19,
+   "monthlyIncVat": 1376.86,
+   "initialPaymentIncVat": 1376.86,
    "fees": 299,
    "stock": "factory",
    "delivery": null,
@@ -1710,7 +1680,7 @@
    "note": null,
    "derivativeId": 26882,
    "capCode": "VOX620CRE5EXTA4 4",
-   "fetchedAt": "2026-11-27T12:51:11.434Z"
+   "fetchedAt": "2026-11-30T13:45:13.540Z"
   },
   {
    "source": "aa",
@@ -1740,7 +1710,7 @@
    "note": null,
    "derivativeId": 26883,
    "capCode": "VOX620PD 5EXTA4 4",
-   "fetchedAt": "2026-11-27T12:51:11.466Z"
+   "fetchedAt": "2026-11-30T13:45:13.788Z"
   },
   {
    "source": "aa",
@@ -1756,11 +1726,11 @@
    "powerHp": null,
    "transmission": "auto",
    "drive": "awd",
-   "termMonths": 48,
-   "initialMonths": 1,
+   "termMonths": 36,
+   "initialMonths": 3,
    "annualMileage": 10000,
-   "monthlyIncVat": 1195.8,
-   "initialPaymentIncVat": 1195.8,
+   "monthlyIncVat": 1266.4,
+   "initialPaymentIncVat": 3799.19,
    "fees": 299,
    "stock": "factory",
    "delivery": null,
@@ -1770,7 +1740,7 @@
    "note": null,
    "derivativeId": 26882,
    "capCode": "VOX620CRE5EXTA4 4",
-   "fetchedAt": "2026-11-27T12:51:11.770Z"
+   "fetchedAt": "2026-11-30T13:45:13.876Z"
   },
   {
    "source": "aa",
@@ -1800,7 +1770,7 @@
    "note": null,
    "derivativeId": 26883,
    "capCode": "VOX620PD 5EXTA4 4",
-   "fetchedAt": "2026-11-27T12:51:11.799Z"
+   "fetchedAt": "2026-11-30T13:45:14.122Z"
   },
   {
    "source": "aa",
@@ -1817,10 +1787,10 @@
    "transmission": "auto",
    "drive": "awd",
    "termMonths": 48,
-   "initialMonths": 3,
+   "initialMonths": 1,
    "annualMileage": 10000,
-   "monthlyIncVat": 1114.54,
-   "initialPaymentIncVat": 3343.61,
+   "monthlyIncVat": 1195.8,
+   "initialPaymentIncVat": 1195.8,
    "fees": 299,
    "stock": "factory",
    "delivery": null,
@@ -1830,7 +1800,7 @@
    "note": null,
    "derivativeId": 26882,
    "capCode": "VOX620CRE5EXTA4 4",
-   "fetchedAt": "2026-11-27T12:51:12.110Z"
+   "fetchedAt": "2026-11-30T13:45:14.210Z"
   },
   {
    "source": "aa",
@@ -1860,15 +1830,15 @@
    "note": null,
    "derivativeId": 26883,
    "capCode": "VOX620PD 5EXTA4 4",
-   "fetchedAt": "2026-11-27T12:51:12.131Z"
+   "fetchedAt": "2026-11-30T13:45:14.460Z"
   },
   {
    "source": "aa",
    "modelId": "volvo-xc60",
-   "url": "https://www.theaa.com/leasing/cars/volvo/xc60/2-0-t6-350-phev-plus-black-ed-5dr-awd-geartronic-107439",
+   "url": "https://www.theaa.com/leasing/cars/volvo/xc60/2-0-t6-350-phev-core-5dr-awd-geartronic",
    "make": "Volvo",
    "model": "XC60",
-   "derivative": "2.0 T6 [350] PHEV Plus Black Ed 5dr AWD Geartronic",
+   "derivative": "2.0 T6 [350] PHEV Core 5dr AWD Geartronic",
    "trim": null,
    "siteModel": "Xc60 Estate",
    "fuel": "phev",
@@ -1876,11 +1846,11 @@
    "powerHp": null,
    "transmission": "auto",
    "drive": "awd",
-   "termMonths": 24,
-   "initialMonths": 1,
+   "termMonths": 48,
+   "initialMonths": 3,
    "annualMileage": 10000,
-   "monthlyIncVat": 1959.05,
-   "initialPaymentIncVat": 1959.05,
+   "monthlyIncVat": 1114.54,
+   "initialPaymentIncVat": 3343.61,
    "fees": 299,
    "stock": "factory",
    "delivery": null,
@@ -1888,9 +1858,9 @@
     "350"
    ],
    "note": null,
-   "derivativeId": 26884,
-   "capCode": "VOX620PBE5EXTA4 4",
-   "fetchedAt": "2026-11-27T12:51:12.463Z"
+   "derivativeId": 26882,
+   "capCode": "VOX620CRE5EXTA4 4",
+   "fetchedAt": "2026-11-30T13:45:14.550Z"
   },
   {
    "source": "aa",
@@ -1920,7 +1890,37 @@
    "note": null,
    "derivativeId": 26883,
    "capCode": "VOX620PD 5EXTA4 4",
-   "fetchedAt": "2026-11-27T12:51:12.465Z"
+   "fetchedAt": "2026-11-30T13:45:14.794Z"
+  },
+  {
+   "source": "aa",
+   "modelId": "volvo-xc60",
+   "url": "https://www.theaa.com/leasing/cars/volvo/xc60/2-0-t6-350-phev-plus-black-ed-5dr-awd-geartronic-107439",
+   "make": "Volvo",
+   "model": "XC60",
+   "derivative": "2.0 T6 [350] PHEV Plus Black Ed 5dr AWD Geartronic",
+   "trim": null,
+   "siteModel": "Xc60 Estate",
+   "fuel": "phev",
+   "engine": "2.0",
+   "powerHp": null,
+   "transmission": "auto",
+   "drive": "awd",
+   "termMonths": 24,
+   "initialMonths": 1,
+   "annualMileage": 10000,
+   "monthlyIncVat": 1959.05,
+   "initialPaymentIncVat": 1959.05,
+   "fees": 299,
+   "stock": "factory",
+   "delivery": null,
+   "options": [
+    "350"
+   ],
+   "note": null,
+   "derivativeId": 26884,
+   "capCode": "VOX620PBE5EXTA4 4",
+   "fetchedAt": "2026-11-30T13:45:14.893Z"
   },
   {
    "source": "aa",
@@ -1950,7 +1950,7 @@
    "note": null,
    "derivativeId": 26885,
    "capCode": "VOX620UTD5EXTA4 4",
-   "fetchedAt": "2026-11-27T12:51:12.807Z"
+   "fetchedAt": "2026-11-30T13:45:15.137Z"
   },
   {
    "source": "aa",
@@ -1980,7 +1980,37 @@
    "note": null,
    "derivativeId": 26884,
    "capCode": "VOX620PBE5EXTA4 4",
-   "fetchedAt": "2026-11-27T12:51:12.808Z"
+   "fetchedAt": "2026-11-30T13:45:15.248Z"
+  },
+  {
+   "source": "aa",
+   "modelId": "volvo-xc60",
+   "url": "https://www.theaa.com/leasing/cars/volvo/xc60/2-0-t8-455-phev-ultra-dark-5dr-awd-geartronic-107440",
+   "make": "Volvo",
+   "model": "XC60",
+   "derivative": "2.0 T8 [455] PHEV Ultra Dark 5dr AWD Geartronic",
+   "trim": null,
+   "siteModel": "Xc60 Estate",
+   "fuel": "phev",
+   "engine": "2.0",
+   "powerHp": null,
+   "transmission": "auto",
+   "drive": "awd",
+   "termMonths": 24,
+   "initialMonths": 3,
+   "annualMileage": 10000,
+   "monthlyIncVat": 1935.82,
+   "initialPaymentIncVat": 5807.45,
+   "fees": 299,
+   "stock": "factory",
+   "delivery": null,
+   "options": [
+    "455"
+   ],
+   "note": null,
+   "derivativeId": 26885,
+   "capCode": "VOX620UTD5EXTA4 4",
+   "fetchedAt": "2026-11-30T13:45:15.483Z"
   },
   {
    "source": "aa",
@@ -2010,7 +2040,7 @@
    "note": null,
    "derivativeId": 26884,
    "capCode": "VOX620PBE5EXTA4 4",
-   "fetchedAt": "2026-11-27T12:51:13.143Z"
+   "fetchedAt": "2026-11-30T13:45:15.592Z"
   },
   {
    "source": "aa",
@@ -2026,11 +2056,11 @@
    "powerHp": null,
    "transmission": "auto",
    "drive": "awd",
-   "termMonths": 24,
-   "initialMonths": 3,
+   "termMonths": 36,
+   "initialMonths": 1,
    "annualMileage": 10000,
-   "monthlyIncVat": 1935.82,
-   "initialPaymentIncVat": 5807.45,
+   "monthlyIncVat": 1638.9,
+   "initialPaymentIncVat": 1638.9,
    "fees": 299,
    "stock": "factory",
    "delivery": null,
@@ -2040,7 +2070,7 @@
    "note": null,
    "derivativeId": 26885,
    "capCode": "VOX620UTD5EXTA4 4",
-   "fetchedAt": "2026-11-27T12:51:13.158Z"
+   "fetchedAt": "2026-11-30T13:45:15.821Z"
   },
   {
    "source": "aa",
@@ -2070,37 +2100,7 @@
    "note": null,
    "derivativeId": 26884,
    "capCode": "VOX620PBE5EXTA4 4",
-   "fetchedAt": "2026-11-27T12:51:13.480Z"
-  },
-  {
-   "source": "aa",
-   "modelId": "volvo-xc60",
-   "url": "https://www.theaa.com/leasing/cars/volvo/xc60/2-0-t8-455-phev-ultra-dark-5dr-awd-geartronic-107440",
-   "make": "Volvo",
-   "model": "XC60",
-   "derivative": "2.0 T8 [455] PHEV Ultra Dark 5dr AWD Geartronic",
-   "trim": null,
-   "siteModel": "Xc60 Estate",
-   "fuel": "phev",
-   "engine": "2.0",
-   "powerHp": null,
-   "transmission": "auto",
-   "drive": "awd",
-   "termMonths": 36,
-   "initialMonths": 1,
-   "annualMileage": 10000,
-   "monthlyIncVat": 1638.9,
-   "initialPaymentIncVat": 1638.9,
-   "fees": 299,
-   "stock": "factory",
-   "delivery": null,
-   "options": [
-    "455"
-   ],
-   "note": null,
-   "derivativeId": 26885,
-   "capCode": "VOX620UTD5EXTA4 4",
-   "fetchedAt": "2026-11-27T12:51:13.493Z"
+   "fetchedAt": "2026-11-30T13:45:15.937Z"
   },
   {
    "source": "aa",
@@ -2130,7 +2130,7 @@
    "note": null,
    "derivativeId": 26885,
    "capCode": "VOX620UTD5EXTA4 4",
-   "fetchedAt": "2026-11-27T12:51:13.824Z"
+   "fetchedAt": "2026-11-30T13:45:16.215Z"
   },
   {
    "source": "aa",
@@ -2160,7 +2160,7 @@
    "note": null,
    "derivativeId": 26884,
    "capCode": "VOX620PBE5EXTA4 4",
-   "fetchedAt": "2026-11-27T12:51:13.869Z"
+   "fetchedAt": "2026-11-30T13:45:16.272Z"
   },
   {
    "source": "aa",
@@ -2190,7 +2190,7 @@
    "note": null,
    "derivativeId": 26885,
    "capCode": "VOX620UTD5EXTA4 4",
-   "fetchedAt": "2026-11-27T12:51:14.166Z"
+   "fetchedAt": "2026-11-30T13:45:16.552Z"
   },
   {
    "source": "aa",
@@ -2220,7 +2220,7 @@
    "note": null,
    "derivativeId": 26884,
    "capCode": "VOX620PBE5EXTA4 4",
-   "fetchedAt": "2026-11-27T12:51:14.204Z"
+   "fetchedAt": "2026-11-30T13:45:16.609Z"
   },
   {
    "source": "aa",
@@ -2250,7 +2250,7 @@
    "note": null,
    "derivativeId": 26885,
    "capCode": "VOX620UTD5EXTA4 4",
-   "fetchedAt": "2026-11-27T12:51:14.509Z"
+   "fetchedAt": "2026-11-30T13:45:16.889Z"
   },
   {
    "source": "aa",
@@ -2280,7 +2280,7 @@
    "note": null,
    "derivativeId": 26886,
    "capCode": "VOX620UTB5EXTA4 4",
-   "fetchedAt": "2026-11-27T12:51:14.547Z"
+   "fetchedAt": "2026-11-30T13:45:16.953Z"
   },
   {
    "source": "aa",
@@ -2308,7 +2308,7 @@
    "note": null,
    "derivativeId": 26887,
    "capCode": "VOX620BEU5EXTA4 4",
-   "fetchedAt": "2026-11-27T12:51:14.851Z"
+   "fetchedAt": "2026-11-30T13:45:17.237Z"
   },
   {
    "source": "aa",
@@ -2338,7 +2338,7 @@
    "note": null,
    "derivativeId": 26886,
    "capCode": "VOX620UTB5EXTA4 4",
-   "fetchedAt": "2026-11-27T12:51:14.893Z"
+   "fetchedAt": "2026-11-30T13:45:17.302Z"
   },
   {
    "source": "aa",
@@ -2366,7 +2366,7 @@
    "note": null,
    "derivativeId": 26887,
    "capCode": "VOX620BEU5EXTA4 4",
-   "fetchedAt": "2026-11-27T12:51:15.200Z"
+   "fetchedAt": "2026-11-30T13:45:17.579Z"
   },
   {
    "source": "aa",
@@ -2396,7 +2396,7 @@
    "note": null,
    "derivativeId": 26886,
    "capCode": "VOX620UTB5EXTA4 4",
-   "fetchedAt": "2026-11-27T12:51:15.228Z"
+   "fetchedAt": "2026-11-30T13:45:17.683Z"
   },
   {
    "source": "aa",
@@ -2424,7 +2424,7 @@
    "note": null,
    "derivativeId": 26887,
    "capCode": "VOX620BEU5EXTA4 4",
-   "fetchedAt": "2026-11-27T12:51:15.533Z"
+   "fetchedAt": "2026-11-30T13:45:17.917Z"
   },
   {
    "source": "aa",
@@ -2454,7 +2454,7 @@
    "note": null,
    "derivativeId": 26886,
    "capCode": "VOX620UTB5EXTA4 4",
-   "fetchedAt": "2026-11-27T12:51:15.567Z"
+   "fetchedAt": "2026-11-30T13:45:18.016Z"
   },
   {
    "source": "aa",
@@ -2482,7 +2482,7 @@
    "note": null,
    "derivativeId": 26887,
    "capCode": "VOX620BEU5EXTA4 4",
-   "fetchedAt": "2026-11-27T12:51:15.869Z"
+   "fetchedAt": "2026-11-30T13:45:18.249Z"
   },
   {
    "source": "aa",
@@ -2512,7 +2512,7 @@
    "note": null,
    "derivativeId": 26886,
    "capCode": "VOX620UTB5EXTA4 4",
-   "fetchedAt": "2026-11-27T12:51:15.901Z"
+   "fetchedAt": "2026-11-30T13:45:18.361Z"
   },
   {
    "source": "aa",
@@ -2540,7 +2540,7 @@
    "note": null,
    "derivativeId": 26887,
    "capCode": "VOX620BEU5EXTA4 4",
-   "fetchedAt": "2026-11-27T12:51:16.207Z"
+   "fetchedAt": "2026-11-30T13:45:18.582Z"
   },
   {
    "source": "aa",
@@ -2570,7 +2570,7 @@
    "note": null,
    "derivativeId": 26886,
    "capCode": "VOX620UTB5EXTA4 4",
-   "fetchedAt": "2026-11-27T12:51:16.240Z"
+   "fetchedAt": "2026-11-30T13:45:18.693Z"
   },
   {
    "source": "aa",
@@ -2598,7 +2598,7 @@
    "note": null,
    "derivativeId": 26887,
    "capCode": "VOX620BEU5EXTA4 4",
-   "fetchedAt": "2026-11-27T12:51:16.543Z"
+   "fetchedAt": "2026-11-30T13:45:18.919Z"
   },
   {
    "source": "aa",
@@ -2626,7 +2626,7 @@
    "note": null,
    "derivativeId": 26982,
    "capCode": "VOX620PPB5EPTA4 4",
-   "fetchedAt": "2026-11-27T12:51:16.584Z"
+   "fetchedAt": "2026-11-30T13:45:19.038Z"
   },
   {
    "source": "aa",
@@ -2656,7 +2656,7 @@
    "note": null,
    "derivativeId": 28751,
    "capCode": "VOX620CR35EXTA4 4",
-   "fetchedAt": "2026-11-27T12:51:16.889Z"
+   "fetchedAt": "2026-11-30T13:45:19.268Z"
   },
   {
    "source": "aa",
@@ -2684,7 +2684,7 @@
    "note": null,
    "derivativeId": 26982,
    "capCode": "VOX620PPB5EPTA4 4",
-   "fetchedAt": "2026-11-27T12:51:16.939Z"
+   "fetchedAt": "2026-11-30T13:45:19.381Z"
   },
   {
    "source": "aa",
@@ -2714,7 +2714,7 @@
    "note": null,
    "derivativeId": 28751,
    "capCode": "VOX620CR35EXTA4 4",
-   "fetchedAt": "2026-11-27T12:51:17.241Z"
+   "fetchedAt": "2026-11-30T13:45:19.609Z"
   },
   {
    "source": "aa",
@@ -2742,7 +2742,7 @@
    "note": null,
    "derivativeId": 26982,
    "capCode": "VOX620PPB5EPTA4 4",
-   "fetchedAt": "2026-11-27T12:51:17.282Z"
+   "fetchedAt": "2026-11-30T13:45:19.716Z"
   },
   {
    "source": "aa",
@@ -2772,7 +2772,7 @@
    "note": null,
    "derivativeId": 28751,
    "capCode": "VOX620CR35EXTA4 4",
-   "fetchedAt": "2026-11-27T12:51:17.589Z"
+   "fetchedAt": "2026-11-30T13:45:19.942Z"
   },
   {
    "source": "aa",
@@ -2800,7 +2800,7 @@
    "note": null,
    "derivativeId": 26982,
    "capCode": "VOX620PPB5EPTA4 4",
-   "fetchedAt": "2026-11-27T12:51:17.628Z"
+   "fetchedAt": "2026-11-30T13:45:20.058Z"
   },
   {
    "source": "aa",
@@ -2830,7 +2830,7 @@
    "note": null,
    "derivativeId": 28751,
    "capCode": "VOX620CR35EXTA4 4",
-   "fetchedAt": "2026-11-27T12:51:17.924Z"
+   "fetchedAt": "2026-11-30T13:45:20.276Z"
   },
   {
    "source": "aa",
@@ -2858,7 +2858,7 @@
    "note": null,
    "derivativeId": 26982,
    "capCode": "VOX620PPB5EPTA4 4",
-   "fetchedAt": "2026-11-27T12:51:17.961Z"
+   "fetchedAt": "2026-11-30T13:45:20.394Z"
   },
   {
    "source": "aa",
@@ -2888,7 +2888,7 @@
    "note": null,
    "derivativeId": 28751,
    "capCode": "VOX620CR35EXTA4 4",
-   "fetchedAt": "2026-11-27T12:51:18.260Z"
+   "fetchedAt": "2026-11-30T13:45:20.614Z"
   },
   {
    "source": "aa",
@@ -2916,7 +2916,7 @@
    "note": null,
    "derivativeId": 26982,
    "capCode": "VOX620PPB5EPTA4 4",
-   "fetchedAt": "2026-11-27T12:51:18.294Z"
+   "fetchedAt": "2026-11-30T13:45:20.736Z"
   },
   {
    "source": "aa",
@@ -2946,7 +2946,7 @@
    "note": null,
    "derivativeId": 28751,
    "capCode": "VOX620CR35EXTA4 4",
-   "fetchedAt": "2026-11-27T12:51:18.596Z"
+   "fetchedAt": "2026-11-30T13:45:20.950Z"
   },
   {
    "source": "aa",
@@ -2976,7 +2976,7 @@
    "note": null,
    "derivativeId": 28752,
    "capCode": "VOX620PB35EXTA4 4",
-   "fetchedAt": "2026-11-27T12:51:18.653Z"
+   "fetchedAt": "2026-11-30T13:45:21.082Z"
   },
   {
    "source": "aa",
@@ -3006,7 +3006,7 @@
    "note": null,
    "derivativeId": 28753,
    "capCode": "VOX620PP35EXTA4 4",
-   "fetchedAt": "2026-11-27T12:51:18.944Z"
+   "fetchedAt": "2026-11-30T13:45:21.300Z"
   },
   {
    "source": "aa",
@@ -3036,7 +3036,7 @@
    "note": null,
    "derivativeId": 28752,
    "capCode": "VOX620PB35EXTA4 4",
-   "fetchedAt": "2026-11-27T12:51:18.996Z"
+   "fetchedAt": "2026-11-30T13:45:21.424Z"
   },
   {
    "source": "aa",
@@ -3066,7 +3066,7 @@
    "note": null,
    "derivativeId": 28753,
    "capCode": "VOX620PP35EXTA4 4",
-   "fetchedAt": "2026-11-27T12:51:19.293Z"
+   "fetchedAt": "2026-11-30T13:45:21.652Z"
   },
   {
    "source": "aa",
@@ -3096,7 +3096,7 @@
    "note": null,
    "derivativeId": 28752,
    "capCode": "VOX620PB35EXTA4 4",
-   "fetchedAt": "2026-11-27T12:51:19.329Z"
+   "fetchedAt": "2026-11-30T13:45:21.758Z"
   },
   {
    "source": "aa",
@@ -3126,7 +3126,7 @@
    "note": null,
    "derivativeId": 28753,
    "capCode": "VOX620PP35EXTA4 4",
-   "fetchedAt": "2026-11-27T12:51:19.626Z"
+   "fetchedAt": "2026-11-30T13:45:21.993Z"
   },
   {
    "source": "aa",
@@ -3156,7 +3156,7 @@
    "note": null,
    "derivativeId": 28752,
    "capCode": "VOX620PB35EXTA4 4",
-   "fetchedAt": "2026-11-27T12:51:19.664Z"
+   "fetchedAt": "2026-11-30T13:45:22.098Z"
   },
   {
    "source": "aa",
@@ -3186,7 +3186,7 @@
    "note": null,
    "derivativeId": 28753,
    "capCode": "VOX620PP35EXTA4 4",
-   "fetchedAt": "2026-11-27T12:51:19.962Z"
+   "fetchedAt": "2026-11-30T13:45:22.328Z"
   },
   {
    "source": "aa",
@@ -3216,7 +3216,7 @@
    "note": null,
    "derivativeId": 28752,
    "capCode": "VOX620PB35EXTA4 4",
-   "fetchedAt": "2026-11-27T12:51:19.993Z"
+   "fetchedAt": "2026-11-30T13:45:22.435Z"
   },
   {
    "source": "aa",
@@ -3246,7 +3246,7 @@
    "note": null,
    "derivativeId": 28753,
    "capCode": "VOX620PP35EXTA4 4",
-   "fetchedAt": "2026-11-27T12:51:20.304Z"
+   "fetchedAt": "2026-11-30T13:45:22.662Z"
   },
   {
    "source": "aa",
@@ -3276,7 +3276,7 @@
    "note": null,
    "derivativeId": 28752,
    "capCode": "VOX620PB35EXTA4 4",
-   "fetchedAt": "2026-11-27T12:51:20.327Z"
+   "fetchedAt": "2026-11-30T13:45:22.780Z"
   },
   {
    "source": "aa",
@@ -3306,7 +3306,7 @@
    "note": null,
    "derivativeId": 28753,
    "capCode": "VOX620PP35EXTA4 4",
-   "fetchedAt": "2026-11-27T12:51:20.643Z"
+   "fetchedAt": "2026-11-30T13:45:22.993Z"
   },
   {
    "source": "aa",
@@ -3336,7 +3336,7 @@
    "note": null,
    "derivativeId": 28754,
    "capCode": "VOX620PR35EXTA4 4",
-   "fetchedAt": "2026-11-27T12:51:20.666Z"
+   "fetchedAt": "2026-11-30T13:45:23.122Z"
   },
   {
    "source": "aa",
@@ -3364,7 +3364,7 @@
    "note": null,
    "derivativeId": 28755,
    "capCode": "VOX620UB65EXTA4 4",
-   "fetchedAt": "2026-11-27T12:51:20.993Z"
+   "fetchedAt": "2026-11-30T13:45:23.348Z"
   },
   {
    "source": "aa",
@@ -3394,7 +3394,7 @@
    "note": null,
    "derivativeId": 28754,
    "capCode": "VOX620PR35EXTA4 4",
-   "fetchedAt": "2026-11-27T12:51:21.011Z"
+   "fetchedAt": "2026-11-30T13:45:23.469Z"
   },
   {
    "source": "aa",
@@ -3422,7 +3422,7 @@
    "note": null,
    "derivativeId": 28755,
    "capCode": "VOX620UB65EXTA4 4",
-   "fetchedAt": "2026-11-27T12:51:21.332Z"
+   "fetchedAt": "2026-11-30T13:45:23.691Z"
   },
   {
    "source": "aa",
@@ -3452,7 +3452,7 @@
    "note": null,
    "derivativeId": 28754,
    "capCode": "VOX620PR35EXTA4 4",
-   "fetchedAt": "2026-11-27T12:51:21.342Z"
+   "fetchedAt": "2026-11-30T13:45:23.799Z"
   },
   {
    "source": "aa",
@@ -3480,7 +3480,7 @@
    "note": null,
    "derivativeId": 28755,
    "capCode": "VOX620UB65EXTA4 4",
-   "fetchedAt": "2026-11-27T12:51:21.667Z"
+   "fetchedAt": "2026-11-30T13:45:24.027Z"
   },
   {
    "source": "aa",
@@ -3510,7 +3510,7 @@
    "note": null,
    "derivativeId": 28754,
    "capCode": "VOX620PR35EXTA4 4",
-   "fetchedAt": "2026-11-27T12:51:21.680Z"
+   "fetchedAt": "2026-11-30T13:45:24.135Z"
   },
   {
    "source": "aa",
@@ -3538,7 +3538,7 @@
    "note": null,
    "derivativeId": 28755,
    "capCode": "VOX620UB65EXTA4 4",
-   "fetchedAt": "2026-11-27T12:51:22.006Z"
+   "fetchedAt": "2026-11-30T13:45:24.362Z"
   },
   {
    "source": "aa",
@@ -3568,7 +3568,35 @@
    "note": null,
    "derivativeId": 28754,
    "capCode": "VOX620PR35EXTA4 4",
-   "fetchedAt": "2026-11-27T12:51:22.016Z"
+   "fetchedAt": "2026-11-30T13:45:24.474Z"
+  },
+  {
+   "source": "aa",
+   "modelId": "volvo-xc60",
+   "url": "https://www.theaa.com/leasing/cars/volvo/xc60/2-0-t8-406-phev-ultra-black-ed-5dr-awd-geartronic",
+   "make": "Volvo",
+   "model": "XC60",
+   "derivative": "2.0 T8 406 PHEV Ultra Black Ed 5dr AWD Geartronic",
+   "trim": null,
+   "siteModel": "Xc60 Estate",
+   "fuel": "phev",
+   "engine": "2.0",
+   "powerHp": null,
+   "transmission": "auto",
+   "drive": "awd",
+   "termMonths": 48,
+   "initialMonths": 1,
+   "annualMileage": 10000,
+   "monthlyIncVat": 827.4,
+   "initialPaymentIncVat": 827.4,
+   "fees": 299,
+   "stock": "factory",
+   "delivery": null,
+   "options": [],
+   "note": null,
+   "derivativeId": 28755,
+   "capCode": "VOX620UB65EXTA4 4",
+   "fetchedAt": "2026-11-30T13:45:24.693Z"
   },
   {
    "source": "aa",
@@ -3598,35 +3626,7 @@
    "note": null,
    "derivativeId": 28754,
    "capCode": "VOX620PR35EXTA4 4",
-   "fetchedAt": "2026-11-27T12:51:22.350Z"
-  },
-  {
-   "source": "aa",
-   "modelId": "volvo-xc60",
-   "url": "https://www.theaa.com/leasing/cars/volvo/xc60/2-0-t8-406-phev-ultra-black-ed-5dr-awd-geartronic",
-   "make": "Volvo",
-   "model": "XC60",
-   "derivative": "2.0 T8 406 PHEV Ultra Black Ed 5dr AWD Geartronic",
-   "trim": null,
-   "siteModel": "Xc60 Estate",
-   "fuel": "phev",
-   "engine": "2.0",
-   "powerHp": null,
-   "transmission": "auto",
-   "drive": "awd",
-   "termMonths": 48,
-   "initialMonths": 1,
-   "annualMileage": 10000,
-   "monthlyIncVat": 827.4,
-   "initialPaymentIncVat": 827.4,
-   "fees": 299,
-   "stock": "factory",
-   "delivery": null,
-   "options": [],
-   "note": null,
-   "derivativeId": 28755,
-   "capCode": "VOX620UB65EXTA4 4",
-   "fetchedAt": "2026-11-27T12:51:22.350Z"
+   "fetchedAt": "2026-11-30T13:45:24.807Z"
   },
   {
    "source": "aa",
@@ -3654,7 +3654,7 @@
    "note": null,
    "derivativeId": 28755,
    "capCode": "VOX620UB65EXTA4 4",
-   "fetchedAt": "2026-11-27T12:51:22.680Z"
+   "fetchedAt": "2026-11-30T13:45:25.035Z"
   },
   {
    "source": "aa",
@@ -3684,7 +3684,7 @@
    "note": null,
    "derivativeId": 28757,
    "capCode": "VOX620UD45EXTA4 4",
-   "fetchedAt": "2026-11-27T12:51:22.696Z"
+   "fetchedAt": "2026-11-30T13:45:25.155Z"
   },
   {
    "source": "aa",
@@ -3714,7 +3714,7 @@
    "note": null,
    "derivativeId": 28758,
    "capCode": "VOX620UT45EXTA4 4",
-   "fetchedAt": "2026-11-27T12:51:23.025Z"
+   "fetchedAt": "2026-11-30T13:45:25.382Z"
   },
   {
    "source": "aa",
@@ -3744,7 +3744,7 @@
    "note": null,
    "derivativeId": 28757,
    "capCode": "VOX620UD45EXTA4 4",
-   "fetchedAt": "2026-11-27T12:51:23.049Z"
+   "fetchedAt": "2026-11-30T13:45:25.497Z"
   },
   {
    "source": "aa",
@@ -3774,7 +3774,7 @@
    "note": null,
    "derivativeId": 28758,
    "capCode": "VOX620UT45EXTA4 4",
-   "fetchedAt": "2026-11-27T12:51:23.364Z"
+   "fetchedAt": "2026-11-30T13:45:25.727Z"
   },
   {
    "source": "aa",
@@ -3804,7 +3804,7 @@
    "note": null,
    "derivativeId": 28757,
    "capCode": "VOX620UD45EXTA4 4",
-   "fetchedAt": "2026-11-27T12:51:23.387Z"
+   "fetchedAt": "2026-11-30T13:45:25.831Z"
   },
   {
    "source": "aa",
@@ -3834,7 +3834,7 @@
    "note": null,
    "derivativeId": 28758,
    "capCode": "VOX620UT45EXTA4 4",
-   "fetchedAt": "2026-11-27T12:51:23.700Z"
+   "fetchedAt": "2026-11-30T13:45:26.083Z"
   },
   {
    "source": "aa",
@@ -3864,7 +3864,7 @@
    "note": null,
    "derivativeId": 28757,
    "capCode": "VOX620UD45EXTA4 4",
-   "fetchedAt": "2026-11-27T12:51:23.717Z"
+   "fetchedAt": "2026-11-30T13:45:26.166Z"
   },
   {
    "source": "aa",
@@ -3894,7 +3894,7 @@
    "note": null,
    "derivativeId": 28758,
    "capCode": "VOX620UT45EXTA4 4",
-   "fetchedAt": "2026-11-27T12:51:24.036Z"
+   "fetchedAt": "2026-11-30T13:45:26.418Z"
   },
   {
    "source": "aa",
@@ -3924,7 +3924,7 @@
    "note": null,
    "derivativeId": 28757,
    "capCode": "VOX620UD45EXTA4 4",
-   "fetchedAt": "2026-11-27T12:51:24.050Z"
+   "fetchedAt": "2026-11-30T13:45:26.501Z"
   },
   {
    "source": "aa",
@@ -3954,7 +3954,7 @@
    "note": null,
    "derivativeId": 28758,
    "capCode": "VOX620UT45EXTA4 4",
-   "fetchedAt": "2026-11-27T12:51:24.369Z"
+   "fetchedAt": "2026-11-30T13:45:26.752Z"
   },
   {
    "source": "aa",
@@ -3984,7 +3984,7 @@
    "note": null,
    "derivativeId": 28757,
    "capCode": "VOX620UD45EXTA4 4",
-   "fetchedAt": "2026-11-27T12:51:24.378Z"
+   "fetchedAt": "2026-11-30T13:45:26.841Z"
   },
   {
    "source": "aa",
@@ -4014,35 +4014,7 @@
    "note": null,
    "derivativeId": 28758,
    "capCode": "VOX620UT45EXTA4 4",
-   "fetchedAt": "2026-11-27T12:51:24.708Z"
-  },
-  {
-   "source": "aa",
-   "modelId": "audi-a5-avant",
-   "url": "https://www.theaa.com/leasing/cars/audi/a5/2-0-tfsi-150-s-line-5dr-s-tronic",
-   "make": "Audi",
-   "model": "A5 Avant",
-   "derivative": "2.0 TFSI 150 S line 5dr S Tronic",
-   "trim": null,
-   "siteModel": "A5 AVANT",
-   "fuel": "petrol",
-   "engine": "2.0",
-   "powerHp": 150,
-   "transmission": "auto",
-   "drive": null,
-   "termMonths": 24,
-   "initialMonths": 1,
-   "annualMileage": 10000,
-   "monthlyIncVat": 510.28,
-   "initialPaymentIncVat": 510.28,
-   "fees": 299,
-   "stock": "stock",
-   "delivery": "2-4 weeks delivery",
-   "options": [],
-   "note": null,
-   "derivativeId": 25790,
-   "capCode": "AUA5201SL5EPTA",
-   "fetchedAt": "2026-11-27T12:51:28.209Z"
+   "fetchedAt": "2026-11-30T13:45:27.084Z"
   },
   {
    "source": "aa",
@@ -4070,7 +4042,35 @@
    "note": null,
    "derivativeId": 28378,
    "capCode": "AUA520BE15EPTA",
-   "fetchedAt": "2026-11-27T12:51:28.209Z"
+   "fetchedAt": "2026-11-30T13:45:30.528Z"
+  },
+  {
+   "source": "aa",
+   "modelId": "audi-a5-avant",
+   "url": "https://www.theaa.com/leasing/cars/audi/a5/2-0-tfsi-150-s-line-5dr-s-tronic",
+   "make": "Audi",
+   "model": "A5 Avant",
+   "derivative": "2.0 TFSI 150 S line 5dr S Tronic",
+   "trim": null,
+   "siteModel": "A5 AVANT",
+   "fuel": "petrol",
+   "engine": "2.0",
+   "powerHp": 150,
+   "transmission": "auto",
+   "drive": null,
+   "termMonths": 24,
+   "initialMonths": 1,
+   "annualMileage": 10000,
+   "monthlyIncVat": 510.28,
+   "initialPaymentIncVat": 510.28,
+   "fees": 299,
+   "stock": "stock",
+   "delivery": "2-4 weeks delivery",
+   "options": [],
+   "note": null,
+   "derivativeId": 25790,
+   "capCode": "AUA5201SL5EPTA",
+   "fetchedAt": "2026-11-30T13:45:30.529Z"
   },
   {
    "source": "aa",
@@ -4098,7 +4098,7 @@
    "note": null,
    "derivativeId": 28378,
    "capCode": "AUA520BE15EPTA",
-   "fetchedAt": "2026-11-27T12:51:28.554Z"
+   "fetchedAt": "2026-11-30T13:45:30.872Z"
   },
   {
    "source": "aa",
@@ -4126,7 +4126,7 @@
    "note": null,
    "derivativeId": 25790,
    "capCode": "AUA5201SL5EPTA",
-   "fetchedAt": "2026-11-27T12:51:28.560Z"
+   "fetchedAt": "2026-11-30T13:45:30.918Z"
   },
   {
    "source": "aa",
@@ -4154,7 +4154,7 @@
    "note": null,
    "derivativeId": 28378,
    "capCode": "AUA520BE15EPTA",
-   "fetchedAt": "2026-11-27T12:51:28.890Z"
+   "fetchedAt": "2026-11-30T13:45:31.210Z"
   },
   {
    "source": "aa",
@@ -4182,7 +4182,7 @@
    "note": null,
    "derivativeId": 25790,
    "capCode": "AUA5201SL5EPTA",
-   "fetchedAt": "2026-11-27T12:51:28.911Z"
+   "fetchedAt": "2026-11-30T13:45:31.255Z"
   },
   {
    "source": "aa",
@@ -4210,7 +4210,7 @@
    "note": null,
    "derivativeId": 28378,
    "capCode": "AUA520BE15EPTA",
-   "fetchedAt": "2026-11-27T12:51:29.223Z"
+   "fetchedAt": "2026-11-30T13:45:31.543Z"
   },
   {
    "source": "aa",
@@ -4238,7 +4238,7 @@
    "note": null,
    "derivativeId": 25790,
    "capCode": "AUA5201SL5EPTA",
-   "fetchedAt": "2026-11-27T12:51:29.248Z"
+   "fetchedAt": "2026-11-30T13:45:31.589Z"
   },
   {
    "source": "aa",
@@ -4266,7 +4266,7 @@
    "note": null,
    "derivativeId": 28378,
    "capCode": "AUA520BE15EPTA",
-   "fetchedAt": "2026-11-27T12:51:29.570Z"
+   "fetchedAt": "2026-11-30T13:45:31.880Z"
   },
   {
    "source": "aa",
@@ -4294,7 +4294,7 @@
    "note": null,
    "derivativeId": 25790,
    "capCode": "AUA5201SL5EPTA",
-   "fetchedAt": "2026-11-27T12:51:29.583Z"
+   "fetchedAt": "2026-11-30T13:45:31.924Z"
   },
   {
    "source": "aa",
@@ -4322,7 +4322,7 @@
    "note": null,
    "derivativeId": 28378,
    "capCode": "AUA520BE15EPTA",
-   "fetchedAt": "2026-11-27T12:51:29.907Z"
+   "fetchedAt": "2026-11-30T13:45:32.214Z"
   },
   {
    "source": "aa",
@@ -4350,7 +4350,7 @@
    "note": null,
    "derivativeId": 25790,
    "capCode": "AUA5201SL5EPTA",
-   "fetchedAt": "2026-11-27T12:51:29.919Z"
+   "fetchedAt": "2026-11-30T13:45:32.260Z"
   },
   {
    "source": "aa",
@@ -4378,7 +4378,7 @@
    "note": null,
    "derivativeId": 25783,
    "capCode": "AUA5202LS5EPTA",
-   "fetchedAt": "2026-11-27T12:51:30.255Z"
+   "fetchedAt": "2026-11-30T13:45:32.561Z"
   },
   {
    "source": "aa",
@@ -4406,35 +4406,7 @@
    "note": null,
    "derivativeId": 28380,
    "capCode": "AUA520BL25EPTA",
-   "fetchedAt": "2026-11-27T12:51:30.261Z"
-  },
-  {
-   "source": "aa",
-   "modelId": "audi-a5-avant",
-   "url": "https://www.theaa.com/leasing/cars/audi/a5/2-0-tfsi-204-black-edition-5dr-s-tronic",
-   "make": "Audi",
-   "model": "A5 Avant",
-   "derivative": "2.0 TFSI 204 Black Edition 5dr S tronic",
-   "trim": null,
-   "siteModel": "A5 AVANT",
-   "fuel": "petrol",
-   "engine": "2.0",
-   "powerHp": 204,
-   "transmission": "auto",
-   "drive": null,
-   "termMonths": 24,
-   "initialMonths": 3,
-   "annualMileage": 10000,
-   "monthlyIncVat": 619.42,
-   "initialPaymentIncVat": 1858.25,
-   "fees": 299,
-   "stock": "stock",
-   "delivery": "2-4 weeks delivery",
-   "options": [],
-   "note": null,
-   "derivativeId": 28380,
-   "capCode": "AUA520BL25EPTA",
-   "fetchedAt": "2026-11-27T12:51:30.608Z"
+   "fetchedAt": "2026-11-30T13:45:32.605Z"
   },
   {
    "source": "aa",
@@ -4462,7 +4434,35 @@
    "note": null,
    "derivativeId": 25783,
    "capCode": "AUA5202LS5EPTA",
-   "fetchedAt": "2026-11-27T12:51:30.609Z"
+   "fetchedAt": "2026-11-30T13:45:32.922Z"
+  },
+  {
+   "source": "aa",
+   "modelId": "audi-a5-avant",
+   "url": "https://www.theaa.com/leasing/cars/audi/a5/2-0-tfsi-204-black-edition-5dr-s-tronic",
+   "make": "Audi",
+   "model": "A5 Avant",
+   "derivative": "2.0 TFSI 204 Black Edition 5dr S tronic",
+   "trim": null,
+   "siteModel": "A5 AVANT",
+   "fuel": "petrol",
+   "engine": "2.0",
+   "powerHp": 204,
+   "transmission": "auto",
+   "drive": null,
+   "termMonths": 24,
+   "initialMonths": 3,
+   "annualMileage": 10000,
+   "monthlyIncVat": 619.42,
+   "initialPaymentIncVat": 1858.25,
+   "fees": 299,
+   "stock": "stock",
+   "delivery": "2-4 weeks delivery",
+   "options": [],
+   "note": null,
+   "derivativeId": 28380,
+   "capCode": "AUA520BL25EPTA",
+   "fetchedAt": "2026-11-30T13:45:32.955Z"
   },
   {
    "source": "aa",
@@ -4490,7 +4490,7 @@
    "note": null,
    "derivativeId": 25783,
    "capCode": "AUA5202LS5EPTA",
-   "fetchedAt": "2026-11-27T12:51:30.944Z"
+   "fetchedAt": "2026-11-30T13:45:33.254Z"
   },
   {
    "source": "aa",
@@ -4518,7 +4518,7 @@
    "note": null,
    "derivativeId": 28380,
    "capCode": "AUA520BL25EPTA",
-   "fetchedAt": "2026-11-27T12:51:30.964Z"
+   "fetchedAt": "2026-11-30T13:45:33.289Z"
   },
   {
    "source": "aa",
@@ -4546,7 +4546,7 @@
    "note": null,
    "derivativeId": 25783,
    "capCode": "AUA5202LS5EPTA",
-   "fetchedAt": "2026-11-27T12:51:31.277Z"
+   "fetchedAt": "2026-11-30T13:45:33.590Z"
   },
   {
    "source": "aa",
@@ -4574,7 +4574,7 @@
    "note": null,
    "derivativeId": 28380,
    "capCode": "AUA520BL25EPTA",
-   "fetchedAt": "2026-11-27T12:51:31.301Z"
+   "fetchedAt": "2026-11-30T13:45:33.620Z"
   },
   {
    "source": "aa",
@@ -4602,7 +4602,7 @@
    "note": null,
    "derivativeId": 25783,
    "capCode": "AUA5202LS5EPTA",
-   "fetchedAt": "2026-11-27T12:51:31.612Z"
+   "fetchedAt": "2026-11-30T13:45:33.927Z"
   },
   {
    "source": "aa",
@@ -4630,7 +4630,7 @@
    "note": null,
    "derivativeId": 28380,
    "capCode": "AUA520BL25EPTA",
-   "fetchedAt": "2026-11-27T12:51:31.637Z"
+   "fetchedAt": "2026-11-30T13:45:33.954Z"
   },
   {
    "source": "aa",
@@ -4658,7 +4658,7 @@
    "note": null,
    "derivativeId": 25783,
    "capCode": "AUA5202LS5EPTA",
-   "fetchedAt": "2026-11-27T12:51:31.948Z"
+   "fetchedAt": "2026-11-30T13:45:34.267Z"
   },
   {
    "source": "aa",
@@ -4686,7 +4686,7 @@
    "note": null,
    "derivativeId": 28380,
    "capCode": "AUA520BL25EPTA",
-   "fetchedAt": "2026-11-27T12:51:31.968Z"
+   "fetchedAt": "2026-11-30T13:45:34.287Z"
   },
   {
    "source": "aa",
@@ -4716,7 +4716,7 @@
    "note": null,
    "derivativeId": 28683,
    "capCode": "AUA5202LT5EPTA",
-   "fetchedAt": "2026-11-27T12:51:32.289Z"
+   "fetchedAt": "2026-11-30T13:45:34.614Z"
   },
   {
    "source": "aa",
@@ -4744,7 +4744,7 @@
    "note": null,
    "derivativeId": 25782,
    "capCode": "AUA5202S 5EPTA",
-   "fetchedAt": "2026-11-27T12:51:32.312Z"
+   "fetchedAt": "2026-11-30T13:45:34.630Z"
   },
   {
    "source": "aa",
@@ -4774,7 +4774,7 @@
    "note": null,
    "derivativeId": 28683,
    "capCode": "AUA5202LT5EPTA",
-   "fetchedAt": "2026-11-27T12:51:32.630Z"
+   "fetchedAt": "2026-11-30T13:45:34.955Z"
   },
   {
    "source": "aa",
@@ -4802,7 +4802,7 @@
    "note": null,
    "derivativeId": 25782,
    "capCode": "AUA5202S 5EPTA",
-   "fetchedAt": "2026-11-27T12:51:32.651Z"
+   "fetchedAt": "2026-11-30T13:45:34.970Z"
   },
   {
    "source": "aa",
@@ -4832,7 +4832,7 @@
    "note": null,
    "derivativeId": 28683,
    "capCode": "AUA5202LT5EPTA",
-   "fetchedAt": "2026-11-27T12:51:32.980Z"
+   "fetchedAt": "2026-11-30T13:45:35.290Z"
   },
   {
    "source": "aa",
@@ -4860,7 +4860,7 @@
    "note": null,
    "derivativeId": 25782,
    "capCode": "AUA5202S 5EPTA",
-   "fetchedAt": "2026-11-27T12:51:32.991Z"
+   "fetchedAt": "2026-11-30T13:45:35.307Z"
   },
   {
    "source": "aa",
@@ -4890,7 +4890,7 @@
    "note": null,
    "derivativeId": 28683,
    "capCode": "AUA5202LT5EPTA",
-   "fetchedAt": "2026-11-27T12:51:33.318Z"
+   "fetchedAt": "2026-11-30T13:45:35.626Z"
   },
   {
    "source": "aa",
@@ -4918,7 +4918,7 @@
    "note": null,
    "derivativeId": 25782,
    "capCode": "AUA5202S 5EPTA",
-   "fetchedAt": "2026-11-27T12:51:33.324Z"
+   "fetchedAt": "2026-11-30T13:45:35.641Z"
   },
   {
    "source": "aa",
@@ -4948,7 +4948,7 @@
    "note": null,
    "derivativeId": 28683,
    "capCode": "AUA5202LT5EPTA",
-   "fetchedAt": "2026-11-27T12:51:33.652Z"
+   "fetchedAt": "2026-11-30T13:45:35.973Z"
   },
   {
    "source": "aa",
@@ -4976,7 +4976,7 @@
    "note": null,
    "derivativeId": 25782,
    "capCode": "AUA5202S 5EPTA",
-   "fetchedAt": "2026-11-27T12:51:33.668Z"
+   "fetchedAt": "2026-11-30T13:45:35.975Z"
   },
   {
    "source": "aa",
@@ -5006,7 +5006,7 @@
    "note": null,
    "derivativeId": 28683,
    "capCode": "AUA5202LT5EPTA",
-   "fetchedAt": "2026-11-27T12:51:33.992Z"
+   "fetchedAt": "2026-11-30T13:45:36.307Z"
   },
   {
    "source": "aa",
@@ -5034,7 +5034,7 @@
    "note": null,
    "derivativeId": 25782,
    "capCode": "AUA5202S 5EPTA",
-   "fetchedAt": "2026-11-27T12:51:34.006Z"
+   "fetchedAt": "2026-11-30T13:45:36.318Z"
   },
   {
    "source": "aa",
@@ -5064,7 +5064,7 @@
    "note": null,
    "derivativeId": 25785,
    "capCode": "AUA520E1P5EPTA",
-   "fetchedAt": "2026-11-27T12:51:34.340Z"
+   "fetchedAt": "2026-11-30T13:45:36.649Z"
   },
   {
    "source": "aa",
@@ -5092,7 +5092,35 @@
    "note": null,
    "derivativeId": 25788,
    "capCode": "AUA5201S 5EPTA",
-   "fetchedAt": "2026-11-27T12:51:34.347Z"
+   "fetchedAt": "2026-11-30T13:45:36.665Z"
+  },
+  {
+   "source": "aa",
+   "modelId": "audi-a5-avant",
+   "url": "https://www.theaa.com/leasing/cars/audi/a5/2-0-tfsi-150-sport-5dr-s-tronic",
+   "make": "Audi",
+   "model": "A5 Avant",
+   "derivative": "2.0 TFSI 150 Sport 5dr S Tronic",
+   "trim": null,
+   "siteModel": "A5 AVANT",
+   "fuel": "petrol",
+   "engine": "2.0",
+   "powerHp": 150,
+   "transmission": "auto",
+   "drive": null,
+   "termMonths": 24,
+   "initialMonths": 3,
+   "annualMileage": 10000,
+   "monthlyIncVat": 796.03,
+   "initialPaymentIncVat": 2388.1,
+   "fees": 299,
+   "stock": "factory",
+   "delivery": null,
+   "options": [],
+   "note": null,
+   "derivativeId": 25788,
+   "capCode": "AUA5201S 5EPTA",
+   "fetchedAt": "2026-11-30T13:45:37.009Z"
   },
   {
    "source": "aa",
@@ -5122,7 +5150,7 @@
    "note": null,
    "derivativeId": 25785,
    "capCode": "AUA520E1P5EPTA",
-   "fetchedAt": "2026-11-27T12:51:34.681Z"
+   "fetchedAt": "2026-11-30T13:45:37.049Z"
   },
   {
    "source": "aa",
@@ -5138,11 +5166,11 @@
    "powerHp": 150,
    "transmission": "auto",
    "drive": null,
-   "termMonths": 24,
-   "initialMonths": 3,
+   "termMonths": 36,
+   "initialMonths": 1,
    "annualMileage": 10000,
-   "monthlyIncVat": 796.03,
-   "initialPaymentIncVat": 2388.1,
+   "monthlyIncVat": 698.34,
+   "initialPaymentIncVat": 698.34,
    "fees": 299,
    "stock": "factory",
    "delivery": null,
@@ -5150,7 +5178,7 @@
    "note": null,
    "derivativeId": 25788,
    "capCode": "AUA5201S 5EPTA",
-   "fetchedAt": "2026-11-27T12:51:34.695Z"
+   "fetchedAt": "2026-11-30T13:45:37.348Z"
   },
   {
    "source": "aa",
@@ -5180,7 +5208,7 @@
    "note": null,
    "derivativeId": 25785,
    "capCode": "AUA520E1P5EPTA",
-   "fetchedAt": "2026-11-27T12:51:35.022Z"
+   "fetchedAt": "2026-11-30T13:45:37.383Z"
   },
   {
    "source": "aa",
@@ -5197,10 +5225,10 @@
    "transmission": "auto",
    "drive": null,
    "termMonths": 36,
-   "initialMonths": 1,
+   "initialMonths": 3,
    "annualMileage": 10000,
-   "monthlyIncVat": 698.34,
-   "initialPaymentIncVat": 698.34,
+   "monthlyIncVat": 661.58,
+   "initialPaymentIncVat": 1984.75,
    "fees": 299,
    "stock": "factory",
    "delivery": null,
@@ -5208,7 +5236,7 @@
    "note": null,
    "derivativeId": 25788,
    "capCode": "AUA5201S 5EPTA",
-   "fetchedAt": "2026-11-27T12:51:35.034Z"
+   "fetchedAt": "2026-11-30T13:45:37.683Z"
   },
   {
    "source": "aa",
@@ -5238,7 +5266,7 @@
    "note": null,
    "derivativeId": 25785,
    "capCode": "AUA520E1P5EPTA",
-   "fetchedAt": "2026-11-27T12:51:35.360Z"
+   "fetchedAt": "2026-11-30T13:45:37.747Z"
   },
   {
    "source": "aa",
@@ -5254,11 +5282,11 @@
    "powerHp": 150,
    "transmission": "auto",
    "drive": null,
-   "termMonths": 36,
-   "initialMonths": 3,
+   "termMonths": 48,
+   "initialMonths": 1,
    "annualMileage": 10000,
-   "monthlyIncVat": 661.58,
-   "initialPaymentIncVat": 1984.75,
+   "monthlyIncVat": 625.04,
+   "initialPaymentIncVat": 625.04,
    "fees": 299,
    "stock": "factory",
    "delivery": null,
@@ -5266,7 +5294,7 @@
    "note": null,
    "derivativeId": 25788,
    "capCode": "AUA5201S 5EPTA",
-   "fetchedAt": "2026-11-27T12:51:35.365Z"
+   "fetchedAt": "2026-11-30T13:45:38.031Z"
   },
   {
    "source": "aa",
@@ -5296,35 +5324,7 @@
    "note": null,
    "derivativeId": 25785,
    "capCode": "AUA520E1P5EPTA",
-   "fetchedAt": "2026-11-27T12:51:35.700Z"
-  },
-  {
-   "source": "aa",
-   "modelId": "audi-a5-avant",
-   "url": "https://www.theaa.com/leasing/cars/audi/a5/2-0-tfsi-150-sport-5dr-s-tronic",
-   "make": "Audi",
-   "model": "A5 Avant",
-   "derivative": "2.0 TFSI 150 Sport 5dr S Tronic",
-   "trim": null,
-   "siteModel": "A5 AVANT",
-   "fuel": "petrol",
-   "engine": "2.0",
-   "powerHp": 150,
-   "transmission": "auto",
-   "drive": null,
-   "termMonths": 48,
-   "initialMonths": 1,
-   "annualMileage": 10000,
-   "monthlyIncVat": 625.04,
-   "initialPaymentIncVat": 625.04,
-   "fees": 299,
-   "stock": "factory",
-   "delivery": null,
-   "options": [],
-   "note": null,
-   "derivativeId": 25788,
-   "capCode": "AUA5201S 5EPTA",
-   "fetchedAt": "2026-11-27T12:51:35.701Z"
+   "fetchedAt": "2026-11-30T13:45:38.081Z"
   },
   {
    "source": "aa",
@@ -5352,7 +5352,7 @@
    "note": null,
    "derivativeId": 25788,
    "capCode": "AUA5201S 5EPTA",
-   "fetchedAt": "2026-11-27T12:51:36.033Z"
+   "fetchedAt": "2026-11-30T13:45:38.388Z"
   },
   {
    "source": "aa",
@@ -5382,7 +5382,7 @@
    "note": null,
    "derivativeId": 25785,
    "capCode": "AUA520E1P5EPTA",
-   "fetchedAt": "2026-11-27T12:51:36.034Z"
+   "fetchedAt": "2026-11-30T13:45:38.423Z"
   },
   {
    "source": "aa",
@@ -5410,7 +5410,7 @@
    "note": null,
    "derivativeId": 25795,
    "capCode": "AUA5202LS5EDTA",
-   "fetchedAt": "2026-11-27T12:51:36.381Z"
+   "fetchedAt": "2026-11-30T13:45:38.778Z"
   },
   {
    "source": "aa",
@@ -5438,7 +5438,7 @@
    "note": null,
    "derivativeId": 25794,
    "capCode": "AUA5202S 5EDTA",
-   "fetchedAt": "2026-11-27T12:51:36.382Z"
+   "fetchedAt": "2026-11-30T13:45:38.788Z"
   },
   {
    "source": "aa",
@@ -5466,7 +5466,7 @@
    "note": null,
    "derivativeId": 25795,
    "capCode": "AUA5202LS5EDTA",
-   "fetchedAt": "2026-11-27T12:51:36.732Z"
+   "fetchedAt": "2026-11-30T13:45:39.130Z"
   },
   {
    "source": "aa",
@@ -5494,35 +5494,7 @@
    "note": null,
    "derivativeId": 25794,
    "capCode": "AUA5202S 5EDTA",
-   "fetchedAt": "2026-11-27T12:51:36.732Z"
-  },
-  {
-   "source": "aa",
-   "modelId": "audi-a5-avant",
-   "url": "https://www.theaa.com/leasing/cars/audi/a5/2-0-tdi-204-sport-5dr-s-tronic",
-   "make": "Audi",
-   "model": "A5 Avant",
-   "derivative": "2.0 TDI 204 Sport 5dr S Tronic",
-   "trim": null,
-   "siteModel": "A5 DIESEL AVANT",
-   "fuel": "diesel",
-   "engine": "2.0",
-   "powerHp": 204,
-   "transmission": "auto",
-   "drive": null,
-   "termMonths": 36,
-   "initialMonths": 1,
-   "annualMileage": 10000,
-   "monthlyIncVat": 745.99,
-   "initialPaymentIncVat": 745.99,
-   "fees": 299,
-   "stock": "factory",
-   "delivery": null,
-   "options": [],
-   "note": null,
-   "derivativeId": 25794,
-   "capCode": "AUA5202S 5EDTA",
-   "fetchedAt": "2026-11-27T12:51:37.065Z"
+   "fetchedAt": "2026-11-30T13:45:39.138Z"
   },
   {
    "source": "aa",
@@ -5550,7 +5522,7 @@
    "note": null,
    "derivativeId": 25795,
    "capCode": "AUA5202LS5EDTA",
-   "fetchedAt": "2026-11-27T12:51:37.066Z"
+   "fetchedAt": "2026-11-30T13:45:39.478Z"
   },
   {
    "source": "aa",
@@ -5567,10 +5539,10 @@
    "transmission": "auto",
    "drive": null,
    "termMonths": 36,
-   "initialMonths": 3,
+   "initialMonths": 1,
    "annualMileage": 10000,
-   "monthlyIncVat": 706.73,
-   "initialPaymentIncVat": 2120.18,
+   "monthlyIncVat": 745.99,
+   "initialPaymentIncVat": 745.99,
    "fees": 299,
    "stock": "factory",
    "delivery": null,
@@ -5578,7 +5550,7 @@
    "note": null,
    "derivativeId": 25794,
    "capCode": "AUA5202S 5EDTA",
-   "fetchedAt": "2026-11-27T12:51:37.402Z"
+   "fetchedAt": "2026-11-30T13:45:39.479Z"
   },
   {
    "source": "aa",
@@ -5606,15 +5578,15 @@
    "note": null,
    "derivativeId": 25795,
    "capCode": "AUA5202LS5EDTA",
-   "fetchedAt": "2026-11-27T12:51:37.402Z"
+   "fetchedAt": "2026-11-30T13:45:39.815Z"
   },
   {
    "source": "aa",
    "modelId": "audi-a5-avant",
-   "url": "https://www.theaa.com/leasing/cars/audi/a5/2-0-tdi-204-s-line-5dr-s-tronic",
+   "url": "https://www.theaa.com/leasing/cars/audi/a5/2-0-tdi-204-sport-5dr-s-tronic",
    "make": "Audi",
    "model": "A5 Avant",
-   "derivative": "2.0 TDI 204 S line 5dr S Tronic",
+   "derivative": "2.0 TDI 204 Sport 5dr S Tronic",
    "trim": null,
    "siteModel": "A5 DIESEL AVANT",
    "fuel": "diesel",
@@ -5622,19 +5594,19 @@
    "powerHp": 204,
    "transmission": "auto",
    "drive": null,
-   "termMonths": 48,
-   "initialMonths": 1,
+   "termMonths": 36,
+   "initialMonths": 3,
    "annualMileage": 10000,
-   "monthlyIncVat": 696.56,
-   "initialPaymentIncVat": 696.56,
+   "monthlyIncVat": 706.73,
+   "initialPaymentIncVat": 2120.18,
    "fees": 299,
    "stock": "factory",
    "delivery": null,
    "options": [],
    "note": null,
-   "derivativeId": 25795,
-   "capCode": "AUA5202LS5EDTA",
-   "fetchedAt": "2026-11-27T12:51:37.736Z"
+   "derivativeId": 25794,
+   "capCode": "AUA5202S 5EDTA",
+   "fetchedAt": "2026-11-30T13:45:39.815Z"
   },
   {
    "source": "aa",
@@ -5662,15 +5634,15 @@
    "note": null,
    "derivativeId": 25794,
    "capCode": "AUA5202S 5EDTA",
-   "fetchedAt": "2026-11-27T12:51:37.738Z"
+   "fetchedAt": "2026-11-30T13:45:40.149Z"
   },
   {
    "source": "aa",
    "modelId": "audi-a5-avant",
-   "url": "https://www.theaa.com/leasing/cars/audi/a5/2-0-tdi-204-sport-5dr-s-tronic",
+   "url": "https://www.theaa.com/leasing/cars/audi/a5/2-0-tdi-204-s-line-5dr-s-tronic",
    "make": "Audi",
    "model": "A5 Avant",
-   "derivative": "2.0 TDI 204 Sport 5dr S Tronic",
+   "derivative": "2.0 TDI 204 S line 5dr S Tronic",
    "trim": null,
    "siteModel": "A5 DIESEL AVANT",
    "fuel": "diesel",
@@ -5679,18 +5651,18 @@
    "transmission": "auto",
    "drive": null,
    "termMonths": 48,
-   "initialMonths": 3,
+   "initialMonths": 1,
    "annualMileage": 10000,
-   "monthlyIncVat": 638.96,
-   "initialPaymentIncVat": 1916.89,
+   "monthlyIncVat": 696.56,
+   "initialPaymentIncVat": 696.56,
    "fees": 299,
    "stock": "factory",
    "delivery": null,
    "options": [],
    "note": null,
-   "derivativeId": 25794,
-   "capCode": "AUA5202S 5EDTA",
-   "fetchedAt": "2026-11-27T12:51:38.072Z"
+   "derivativeId": 25795,
+   "capCode": "AUA5202LS5EDTA",
+   "fetchedAt": "2026-11-30T13:45:40.149Z"
   },
   {
    "source": "aa",
@@ -5718,7 +5690,35 @@
    "note": null,
    "derivativeId": 25795,
    "capCode": "AUA5202LS5EDTA",
-   "fetchedAt": "2026-11-27T12:51:38.078Z"
+   "fetchedAt": "2026-11-30T13:45:40.482Z"
+  },
+  {
+   "source": "aa",
+   "modelId": "audi-a5-avant",
+   "url": "https://www.theaa.com/leasing/cars/audi/a5/2-0-tdi-204-sport-5dr-s-tronic",
+   "make": "Audi",
+   "model": "A5 Avant",
+   "derivative": "2.0 TDI 204 Sport 5dr S Tronic",
+   "trim": null,
+   "siteModel": "A5 DIESEL AVANT",
+   "fuel": "diesel",
+   "engine": "2.0",
+   "powerHp": 204,
+   "transmission": "auto",
+   "drive": null,
+   "termMonths": 48,
+   "initialMonths": 3,
+   "annualMileage": 10000,
+   "monthlyIncVat": 638.96,
+   "initialPaymentIncVat": 1916.89,
+   "fees": 299,
+   "stock": "factory",
+   "delivery": null,
+   "options": [],
+   "note": null,
+   "derivativeId": 25794,
+   "capCode": "AUA5202S 5EDTA",
+   "fetchedAt": "2026-11-30T13:45:40.482Z"
   },
   {
    "source": "aa",
@@ -5746,7 +5746,7 @@
    "note": null,
    "derivativeId": 25797,
    "capCode": "AUA5202LS5EDTA4",
-   "fetchedAt": "2026-11-27T12:51:38.422Z"
+   "fetchedAt": "2026-11-30T13:45:40.830Z"
   },
   {
    "source": "aa",
@@ -5774,7 +5774,7 @@
    "note": null,
    "derivativeId": 26776,
    "capCode": "AUA520SI95EXTA4",
-   "fetchedAt": "2026-11-27T12:51:38.423Z"
+   "fetchedAt": "2026-11-30T13:45:40.833Z"
   },
   {
    "source": "aa",
@@ -5802,7 +5802,7 @@
    "note": null,
    "derivativeId": 26776,
    "capCode": "AUA520SI95EXTA4",
-   "fetchedAt": "2026-11-27T12:51:38.772Z"
+   "fetchedAt": "2026-11-30T13:45:41.175Z"
   },
   {
    "source": "aa",
@@ -5830,7 +5830,7 @@
    "note": null,
    "derivativeId": 25797,
    "capCode": "AUA5202LS5EDTA4",
-   "fetchedAt": "2026-11-27T12:51:38.775Z"
+   "fetchedAt": "2026-11-30T13:45:41.176Z"
   },
   {
    "source": "aa",
@@ -5858,7 +5858,7 @@
    "note": null,
    "derivativeId": 25797,
    "capCode": "AUA5202LS5EDTA4",
-   "fetchedAt": "2026-11-27T12:51:39.104Z"
+   "fetchedAt": "2026-11-30T13:45:41.508Z"
   },
   {
    "source": "aa",
@@ -5886,35 +5886,7 @@
    "note": null,
    "derivativeId": 26776,
    "capCode": "AUA520SI95EXTA4",
-   "fetchedAt": "2026-11-27T12:51:39.105Z"
-  },
-  {
-   "source": "aa",
-   "modelId": "audi-a5-avant",
-   "url": "https://www.theaa.com/leasing/cars/audi/a5/2-0-tfsi-299-e-quattro-s-line-5dr-s-tronic",
-   "make": "Audi",
-   "model": "A5 Avant",
-   "derivative": "2.0 TFSI 299 e Quattro S line 5dr S Tronic",
-   "trim": null,
-   "siteModel": "A5 AVANT",
-   "fuel": "phev",
-   "engine": "2.0",
-   "powerHp": 299,
-   "transmission": "auto",
-   "drive": "awd",
-   "termMonths": 36,
-   "initialMonths": 3,
-   "annualMileage": 10000,
-   "monthlyIncVat": 750.54,
-   "initialPaymentIncVat": 2251.62,
-   "fees": 299,
-   "stock": "factory",
-   "delivery": null,
-   "options": [],
-   "note": null,
-   "derivativeId": 26776,
-   "capCode": "AUA520SI95EXTA4",
-   "fetchedAt": "2026-11-27T12:51:39.438Z"
+   "fetchedAt": "2026-11-30T13:45:41.518Z"
   },
   {
    "source": "aa",
@@ -5942,7 +5914,35 @@
    "note": null,
    "derivativeId": 25797,
    "capCode": "AUA5202LS5EDTA4",
-   "fetchedAt": "2026-11-27T12:51:39.439Z"
+   "fetchedAt": "2026-11-30T13:45:41.844Z"
+  },
+  {
+   "source": "aa",
+   "modelId": "audi-a5-avant",
+   "url": "https://www.theaa.com/leasing/cars/audi/a5/2-0-tfsi-299-e-quattro-s-line-5dr-s-tronic",
+   "make": "Audi",
+   "model": "A5 Avant",
+   "derivative": "2.0 TFSI 299 e Quattro S line 5dr S Tronic",
+   "trim": null,
+   "siteModel": "A5 AVANT",
+   "fuel": "phev",
+   "engine": "2.0",
+   "powerHp": 299,
+   "transmission": "auto",
+   "drive": "awd",
+   "termMonths": 36,
+   "initialMonths": 3,
+   "annualMileage": 10000,
+   "monthlyIncVat": 750.54,
+   "initialPaymentIncVat": 2251.62,
+   "fees": 299,
+   "stock": "factory",
+   "delivery": null,
+   "options": [],
+   "note": null,
+   "derivativeId": 26776,
+   "capCode": "AUA520SI95EXTA4",
+   "fetchedAt": "2026-11-30T13:45:41.852Z"
   },
   {
    "source": "aa",
@@ -5970,7 +5970,7 @@
    "note": null,
    "derivativeId": 25797,
    "capCode": "AUA5202LS5EDTA4",
-   "fetchedAt": "2026-11-27T12:51:39.776Z"
+   "fetchedAt": "2026-11-30T13:45:42.184Z"
   },
   {
    "source": "aa",
@@ -5998,35 +5998,7 @@
    "note": null,
    "derivativeId": 26776,
    "capCode": "AUA520SI95EXTA4",
-   "fetchedAt": "2026-11-27T12:51:39.777Z"
-  },
-  {
-   "source": "aa",
-   "modelId": "audi-a5-avant",
-   "url": "https://www.theaa.com/leasing/cars/audi/a5/2-0-tfsi-299-e-quattro-s-line-5dr-s-tronic",
-   "make": "Audi",
-   "model": "A5 Avant",
-   "derivative": "2.0 TFSI 299 e Quattro S line 5dr S Tronic",
-   "trim": null,
-   "siteModel": "A5 AVANT",
-   "fuel": "phev",
-   "engine": "2.0",
-   "powerHp": 299,
-   "transmission": "auto",
-   "drive": "awd",
-   "termMonths": 48,
-   "initialMonths": 3,
-   "annualMileage": 10000,
-   "monthlyIncVat": 683.11,
-   "initialPaymentIncVat": 2049.34,
-   "fees": 299,
-   "stock": "factory",
-   "delivery": null,
-   "options": [],
-   "note": null,
-   "derivativeId": 26776,
-   "capCode": "AUA520SI95EXTA4",
-   "fetchedAt": "2026-11-27T12:51:40.115Z"
+   "fetchedAt": "2026-11-30T13:45:42.186Z"
   },
   {
    "source": "aa",
@@ -6054,15 +6026,15 @@
    "note": null,
    "derivativeId": 25797,
    "capCode": "AUA5202LS5EDTA4",
-   "fetchedAt": "2026-11-27T12:51:40.115Z"
+   "fetchedAt": "2026-11-30T13:45:42.516Z"
   },
   {
    "source": "aa",
    "modelId": "audi-a5-avant",
-   "url": "https://www.theaa.com/leasing/cars/audi/a5/2-0-tfsi-299-e-quattro-technik-5dr-s-tronic",
+   "url": "https://www.theaa.com/leasing/cars/audi/a5/2-0-tfsi-299-e-quattro-s-line-5dr-s-tronic",
    "make": "Audi",
    "model": "A5 Avant",
-   "derivative": "2.0 TFSI 299 e Quattro Technik 5dr S Tronic",
+   "derivative": "2.0 TFSI 299 e Quattro S line 5dr S Tronic",
    "trim": null,
    "siteModel": "A5 AVANT",
    "fuel": "phev",
@@ -6070,19 +6042,19 @@
    "powerHp": 299,
    "transmission": "auto",
    "drive": "awd",
-   "termMonths": 24,
-   "initialMonths": 1,
+   "termMonths": 48,
+   "initialMonths": 3,
    "annualMileage": 10000,
-   "monthlyIncVat": 922.86,
-   "initialPaymentIncVat": 922.86,
+   "monthlyIncVat": 683.11,
+   "initialPaymentIncVat": 2049.34,
    "fees": 299,
    "stock": "factory",
    "delivery": null,
    "options": [],
    "note": null,
-   "derivativeId": 27753,
-   "capCode": "AUA520E9 5EXTA4",
-   "fetchedAt": "2026-11-27T12:51:40.458Z"
+   "derivativeId": 26776,
+   "capCode": "AUA520SI95EXTA4",
+   "fetchedAt": "2026-11-30T13:45:42.518Z"
   },
   {
    "source": "aa",
@@ -6110,7 +6082,35 @@
    "note": null,
    "derivativeId": 27024,
    "capCode": "AUA520S9 5EXTA4",
-   "fetchedAt": "2026-11-27T12:51:40.472Z"
+   "fetchedAt": "2026-11-30T13:45:42.859Z"
+  },
+  {
+   "source": "aa",
+   "modelId": "audi-a5-avant",
+   "url": "https://www.theaa.com/leasing/cars/audi/a5/2-0-tfsi-299-e-quattro-technik-5dr-s-tronic",
+   "make": "Audi",
+   "model": "A5 Avant",
+   "derivative": "2.0 TFSI 299 e Quattro Technik 5dr S Tronic",
+   "trim": null,
+   "siteModel": "A5 AVANT",
+   "fuel": "phev",
+   "engine": "2.0",
+   "powerHp": 299,
+   "transmission": "auto",
+   "drive": "awd",
+   "termMonths": 24,
+   "initialMonths": 1,
+   "annualMileage": 10000,
+   "monthlyIncVat": 922.86,
+   "initialPaymentIncVat": 922.86,
+   "fees": 299,
+   "stock": "factory",
+   "delivery": null,
+   "options": [],
+   "note": null,
+   "derivativeId": 27753,
+   "capCode": "AUA520E9 5EXTA4",
+   "fetchedAt": "2026-11-30T13:45:42.861Z"
   },
   {
    "source": "aa",
@@ -6138,7 +6138,7 @@
    "note": null,
    "derivativeId": 27753,
    "capCode": "AUA520E9 5EXTA4",
-   "fetchedAt": "2026-11-27T12:51:40.811Z"
+   "fetchedAt": "2026-11-30T13:45:43.207Z"
   },
   {
    "source": "aa",
@@ -6166,7 +6166,7 @@
    "note": null,
    "derivativeId": 27024,
    "capCode": "AUA520S9 5EXTA4",
-   "fetchedAt": "2026-11-27T12:51:40.817Z"
+   "fetchedAt": "2026-11-30T13:45:43.227Z"
   },
   {
    "source": "aa",
@@ -6194,7 +6194,7 @@
    "note": null,
    "derivativeId": 27753,
    "capCode": "AUA520E9 5EXTA4",
-   "fetchedAt": "2026-11-27T12:51:41.149Z"
+   "fetchedAt": "2026-11-30T13:45:43.545Z"
   },
   {
    "source": "aa",
@@ -6222,7 +6222,7 @@
    "note": null,
    "derivativeId": 27024,
    "capCode": "AUA520S9 5EXTA4",
-   "fetchedAt": "2026-11-27T12:51:41.153Z"
+   "fetchedAt": "2026-11-30T13:45:43.564Z"
   },
   {
    "source": "aa",
@@ -6250,7 +6250,7 @@
    "note": null,
    "derivativeId": 27753,
    "capCode": "AUA520E9 5EXTA4",
-   "fetchedAt": "2026-11-27T12:51:41.488Z"
+   "fetchedAt": "2026-11-30T13:45:43.887Z"
   },
   {
    "source": "aa",
@@ -6278,35 +6278,7 @@
    "note": null,
    "derivativeId": 27024,
    "capCode": "AUA520S9 5EXTA4",
-   "fetchedAt": "2026-11-27T12:51:41.489Z"
-  },
-  {
-   "source": "aa",
-   "modelId": "audi-a5-avant",
-   "url": "https://www.theaa.com/leasing/cars/audi/a5/2-0-tfsi-299-e-quattro-technik-5dr-s-tronic",
-   "make": "Audi",
-   "model": "A5 Avant",
-   "derivative": "2.0 TFSI 299 e Quattro Technik 5dr S Tronic",
-   "trim": null,
-   "siteModel": "A5 AVANT",
-   "fuel": "phev",
-   "engine": "2.0",
-   "powerHp": 299,
-   "transmission": "auto",
-   "drive": "awd",
-   "termMonths": 48,
-   "initialMonths": 1,
-   "annualMileage": 10000,
-   "monthlyIncVat": 666.46,
-   "initialPaymentIncVat": 666.46,
-   "fees": 299,
-   "stock": "factory",
-   "delivery": null,
-   "options": [],
-   "note": null,
-   "derivativeId": 27753,
-   "capCode": "AUA520E9 5EXTA4",
-   "fetchedAt": "2026-11-27T12:51:41.819Z"
+   "fetchedAt": "2026-11-30T13:45:43.899Z"
   },
   {
    "source": "aa",
@@ -6334,7 +6306,35 @@
    "note": null,
    "derivativeId": 27024,
    "capCode": "AUA520S9 5EXTA4",
-   "fetchedAt": "2026-11-27T12:51:41.823Z"
+   "fetchedAt": "2026-11-30T13:45:44.239Z"
+  },
+  {
+   "source": "aa",
+   "modelId": "audi-a5-avant",
+   "url": "https://www.theaa.com/leasing/cars/audi/a5/2-0-tfsi-299-e-quattro-technik-5dr-s-tronic",
+   "make": "Audi",
+   "model": "A5 Avant",
+   "derivative": "2.0 TFSI 299 e Quattro Technik 5dr S Tronic",
+   "trim": null,
+   "siteModel": "A5 AVANT",
+   "fuel": "phev",
+   "engine": "2.0",
+   "powerHp": 299,
+   "transmission": "auto",
+   "drive": "awd",
+   "termMonths": 48,
+   "initialMonths": 1,
+   "annualMileage": 10000,
+   "monthlyIncVat": 666.46,
+   "initialPaymentIncVat": 666.46,
+   "fees": 299,
+   "stock": "factory",
+   "delivery": null,
+   "options": [],
+   "note": null,
+   "derivativeId": 27753,
+   "capCode": "AUA520E9 5EXTA4",
+   "fetchedAt": "2026-11-30T13:45:44.239Z"
   },
   {
    "source": "aa",
@@ -6362,7 +6362,7 @@
    "note": null,
    "derivativeId": 27753,
    "capCode": "AUA520E9 5EXTA4",
-   "fetchedAt": "2026-11-27T12:51:42.156Z"
+   "fetchedAt": "2026-11-30T13:45:44.571Z"
   },
   {
    "source": "aa",
@@ -6390,7 +6390,7 @@
    "note": null,
    "derivativeId": 27024,
    "capCode": "AUA520S9 5EXTA4",
-   "fetchedAt": "2026-11-27T12:51:42.156Z"
+   "fetchedAt": "2026-11-30T13:45:44.572Z"
   },
   {
    "source": "aa",
@@ -6420,7 +6420,7 @@
    "note": null,
    "derivativeId": 28377,
    "capCode": "AUA520TB25EPTA",
-   "fetchedAt": "2026-11-27T12:51:42.501Z"
+   "fetchedAt": "2026-11-30T13:45:44.914Z"
   },
   {
    "source": "aa",
@@ -6450,37 +6450,7 @@
    "note": null,
    "derivativeId": 28375,
    "capCode": "AUA520B0T5EPTA",
-   "fetchedAt": "2026-11-27T12:51:42.510Z"
-  },
-  {
-   "source": "aa",
-   "modelId": "audi-a5-avant",
-   "url": "https://www.theaa.com/leasing/cars/audi/a5/2-0-tfsi-150-black-edition-5dr-s-tronic-tech",
-   "make": "Audi",
-   "model": "A5 Avant",
-   "derivative": "2.0 TFSI 150 Black Edition 5dr S tronic [Tech]",
-   "trim": null,
-   "siteModel": "A5 AVANT",
-   "fuel": "petrol",
-   "engine": "2.0",
-   "powerHp": 150,
-   "transmission": "auto",
-   "drive": null,
-   "termMonths": 24,
-   "initialMonths": 3,
-   "annualMileage": 10000,
-   "monthlyIncVat": 939.04,
-   "initialPaymentIncVat": 2817.11,
-   "fees": 299,
-   "stock": "factory",
-   "delivery": null,
-   "options": [
-    "Tech"
-   ],
-   "note": null,
-   "derivativeId": 28375,
-   "capCode": "AUA520B0T5EPTA",
-   "fetchedAt": "2026-11-27T12:51:42.857Z"
+   "fetchedAt": "2026-11-30T13:45:44.923Z"
   },
   {
    "source": "aa",
@@ -6510,7 +6480,37 @@
    "note": null,
    "derivativeId": 28377,
    "capCode": "AUA520TB25EPTA",
-   "fetchedAt": "2026-11-27T12:51:42.866Z"
+   "fetchedAt": "2026-11-30T13:45:45.260Z"
+  },
+  {
+   "source": "aa",
+   "modelId": "audi-a5-avant",
+   "url": "https://www.theaa.com/leasing/cars/audi/a5/2-0-tfsi-150-black-edition-5dr-s-tronic-tech",
+   "make": "Audi",
+   "model": "A5 Avant",
+   "derivative": "2.0 TFSI 150 Black Edition 5dr S tronic [Tech]",
+   "trim": null,
+   "siteModel": "A5 AVANT",
+   "fuel": "petrol",
+   "engine": "2.0",
+   "powerHp": 150,
+   "transmission": "auto",
+   "drive": null,
+   "termMonths": 24,
+   "initialMonths": 3,
+   "annualMileage": 10000,
+   "monthlyIncVat": 939.04,
+   "initialPaymentIncVat": 2817.11,
+   "fees": 299,
+   "stock": "factory",
+   "delivery": null,
+   "options": [
+    "Tech"
+   ],
+   "note": null,
+   "derivativeId": 28375,
+   "capCode": "AUA520B0T5EPTA",
+   "fetchedAt": "2026-11-30T13:45:45.266Z"
   },
   {
    "source": "aa",
@@ -6540,7 +6540,7 @@
    "note": null,
    "derivativeId": 28377,
    "capCode": "AUA520TB25EPTA",
-   "fetchedAt": "2026-11-27T12:51:43.203Z"
+   "fetchedAt": "2026-11-30T13:45:45.593Z"
   },
   {
    "source": "aa",
@@ -6570,37 +6570,7 @@
    "note": null,
    "derivativeId": 28375,
    "capCode": "AUA520B0T5EPTA",
-   "fetchedAt": "2026-11-27T12:51:43.203Z"
-  },
-  {
-   "source": "aa",
-   "modelId": "audi-a5-avant",
-   "url": "https://www.theaa.com/leasing/cars/audi/a5/2-0-tfsi-150-black-edition-5dr-s-tronic-tech",
-   "make": "Audi",
-   "model": "A5 Avant",
-   "derivative": "2.0 TFSI 150 Black Edition 5dr S tronic [Tech]",
-   "trim": null,
-   "siteModel": "A5 AVANT",
-   "fuel": "petrol",
-   "engine": "2.0",
-   "powerHp": 150,
-   "transmission": "auto",
-   "drive": null,
-   "termMonths": 36,
-   "initialMonths": 3,
-   "annualMileage": 10000,
-   "monthlyIncVat": 775.72,
-   "initialPaymentIncVat": 2327.15,
-   "fees": 299,
-   "stock": "factory",
-   "delivery": null,
-   "options": [
-    "Tech"
-   ],
-   "note": null,
-   "derivativeId": 28375,
-   "capCode": "AUA520B0T5EPTA",
-   "fetchedAt": "2026-11-27T12:51:43.536Z"
+   "fetchedAt": "2026-11-30T13:45:45.602Z"
   },
   {
    "source": "aa",
@@ -6630,7 +6600,37 @@
    "note": null,
    "derivativeId": 28377,
    "capCode": "AUA520TB25EPTA",
-   "fetchedAt": "2026-11-27T12:51:43.537Z"
+   "fetchedAt": "2026-11-30T13:45:45.939Z"
+  },
+  {
+   "source": "aa",
+   "modelId": "audi-a5-avant",
+   "url": "https://www.theaa.com/leasing/cars/audi/a5/2-0-tfsi-150-black-edition-5dr-s-tronic-tech",
+   "make": "Audi",
+   "model": "A5 Avant",
+   "derivative": "2.0 TFSI 150 Black Edition 5dr S tronic [Tech]",
+   "trim": null,
+   "siteModel": "A5 AVANT",
+   "fuel": "petrol",
+   "engine": "2.0",
+   "powerHp": 150,
+   "transmission": "auto",
+   "drive": null,
+   "termMonths": 36,
+   "initialMonths": 3,
+   "annualMileage": 10000,
+   "monthlyIncVat": 775.72,
+   "initialPaymentIncVat": 2327.15,
+   "fees": 299,
+   "stock": "factory",
+   "delivery": null,
+   "options": [
+    "Tech"
+   ],
+   "note": null,
+   "derivativeId": 28375,
+   "capCode": "AUA520B0T5EPTA",
+   "fetchedAt": "2026-11-30T13:45:45.939Z"
   },
   {
    "source": "aa",
@@ -6660,7 +6660,7 @@
    "note": null,
    "derivativeId": 28377,
    "capCode": "AUA520TB25EPTA",
-   "fetchedAt": "2026-11-27T12:51:43.873Z"
+   "fetchedAt": "2026-11-30T13:45:46.271Z"
   },
   {
    "source": "aa",
@@ -6690,37 +6690,7 @@
    "note": null,
    "derivativeId": 28375,
    "capCode": "AUA520B0T5EPTA",
-   "fetchedAt": "2026-11-27T12:51:43.881Z"
-  },
-  {
-   "source": "aa",
-   "modelId": "audi-a5-avant",
-   "url": "https://www.theaa.com/leasing/cars/audi/a5/2-0-tfsi-204-black-edition-5dr-s-tronic-tech",
-   "make": "Audi",
-   "model": "A5 Avant",
-   "derivative": "2.0 TFSI 204 Black Edition 5dr S tronic [Tech]",
-   "trim": null,
-   "siteModel": "A5 AVANT",
-   "fuel": "petrol",
-   "engine": "2.0",
-   "powerHp": 204,
-   "transmission": "auto",
-   "drive": null,
-   "termMonths": 48,
-   "initialMonths": 3,
-   "annualMileage": 10000,
-   "monthlyIncVat": 733.88,
-   "initialPaymentIncVat": 2201.65,
-   "fees": 299,
-   "stock": "factory",
-   "delivery": null,
-   "options": [
-    "Tech"
-   ],
-   "note": null,
-   "derivativeId": 28377,
-   "capCode": "AUA520TB25EPTA",
-   "fetchedAt": "2026-11-27T12:51:44.210Z"
+   "fetchedAt": "2026-11-30T13:45:46.271Z"
   },
   {
    "source": "aa",
@@ -6750,7 +6720,37 @@
    "note": null,
    "derivativeId": 28375,
    "capCode": "AUA520B0T5EPTA",
-   "fetchedAt": "2026-11-27T12:51:44.211Z"
+   "fetchedAt": "2026-11-30T13:45:46.604Z"
+  },
+  {
+   "source": "aa",
+   "modelId": "audi-a5-avant",
+   "url": "https://www.theaa.com/leasing/cars/audi/a5/2-0-tfsi-204-black-edition-5dr-s-tronic-tech",
+   "make": "Audi",
+   "model": "A5 Avant",
+   "derivative": "2.0 TFSI 204 Black Edition 5dr S tronic [Tech]",
+   "trim": null,
+   "siteModel": "A5 AVANT",
+   "fuel": "petrol",
+   "engine": "2.0",
+   "powerHp": 204,
+   "transmission": "auto",
+   "drive": null,
+   "termMonths": 48,
+   "initialMonths": 3,
+   "annualMileage": 10000,
+   "monthlyIncVat": 733.88,
+   "initialPaymentIncVat": 2201.65,
+   "fees": 299,
+   "stock": "factory",
+   "delivery": null,
+   "options": [
+    "Tech"
+   ],
+   "note": null,
+   "derivativeId": 28377,
+   "capCode": "AUA520TB25EPTA",
+   "fetchedAt": "2026-11-30T13:45:46.606Z"
   },
   {
    "source": "aa",
@@ -6778,7 +6778,7 @@
    "note": null,
    "derivativeId": 28385,
    "capCode": "AUA520V2 5EPTA",
-   "fetchedAt": "2026-11-27T12:51:44.551Z"
+   "fetchedAt": "2026-11-30T13:45:46.949Z"
   },
   {
    "source": "aa",
@@ -6806,7 +6806,7 @@
    "note": null,
    "derivativeId": 28384,
    "capCode": "AUA520Q9B5EXTA4",
-   "fetchedAt": "2026-11-27T12:51:44.566Z"
+   "fetchedAt": "2026-11-30T13:45:46.950Z"
   },
   {
    "source": "aa",
@@ -6834,7 +6834,7 @@
    "note": null,
    "derivativeId": 28385,
    "capCode": "AUA520V2 5EPTA",
-   "fetchedAt": "2026-11-27T12:51:44.899Z"
+   "fetchedAt": "2026-11-30T13:45:47.296Z"
   },
   {
    "source": "aa",
@@ -6862,7 +6862,7 @@
    "note": null,
    "derivativeId": 28384,
    "capCode": "AUA520Q9B5EXTA4",
-   "fetchedAt": "2026-11-27T12:51:44.907Z"
+   "fetchedAt": "2026-11-30T13:45:47.297Z"
   },
   {
    "source": "aa",
@@ -6890,7 +6890,7 @@
    "note": null,
    "derivativeId": 28384,
    "capCode": "AUA520Q9B5EXTA4",
-   "fetchedAt": "2026-11-27T12:51:45.238Z"
+   "fetchedAt": "2026-11-30T13:45:47.629Z"
   },
   {
    "source": "aa",
@@ -6918,35 +6918,7 @@
    "note": null,
    "derivativeId": 28385,
    "capCode": "AUA520V2 5EPTA",
-   "fetchedAt": "2026-11-27T12:51:45.238Z"
-  },
-  {
-   "source": "aa",
-   "modelId": "audi-a5-avant",
-   "url": "https://www.theaa.com/leasing/cars/audi/a5/2-0-tfsi-204-vorsprung-5dr-s-tronic",
-   "make": "Audi",
-   "model": "A5 Avant",
-   "derivative": "2.0 TFSI 204 Vorsprung 5dr S tronic",
-   "trim": null,
-   "siteModel": "A5 AVANT",
-   "fuel": "petrol",
-   "engine": "2.0",
-   "powerHp": 204,
-   "transmission": "auto",
-   "drive": null,
-   "termMonths": 36,
-   "initialMonths": 3,
-   "annualMileage": 10000,
-   "monthlyIncVat": 837.23,
-   "initialPaymentIncVat": 2511.68,
-   "fees": 299,
-   "stock": "factory",
-   "delivery": null,
-   "options": [],
-   "note": null,
-   "derivativeId": 28385,
-   "capCode": "AUA520V2 5EPTA",
-   "fetchedAt": "2026-11-27T12:51:45.568Z"
+   "fetchedAt": "2026-11-30T13:45:47.630Z"
   },
   {
    "source": "aa",
@@ -6974,7 +6946,35 @@
    "note": null,
    "derivativeId": 28384,
    "capCode": "AUA520Q9B5EXTA4",
-   "fetchedAt": "2026-11-27T12:51:45.578Z"
+   "fetchedAt": "2026-11-30T13:45:47.963Z"
+  },
+  {
+   "source": "aa",
+   "modelId": "audi-a5-avant",
+   "url": "https://www.theaa.com/leasing/cars/audi/a5/2-0-tfsi-204-vorsprung-5dr-s-tronic",
+   "make": "Audi",
+   "model": "A5 Avant",
+   "derivative": "2.0 TFSI 204 Vorsprung 5dr S tronic",
+   "trim": null,
+   "siteModel": "A5 AVANT",
+   "fuel": "petrol",
+   "engine": "2.0",
+   "powerHp": 204,
+   "transmission": "auto",
+   "drive": null,
+   "termMonths": 36,
+   "initialMonths": 3,
+   "annualMileage": 10000,
+   "monthlyIncVat": 837.23,
+   "initialPaymentIncVat": 2511.68,
+   "fees": 299,
+   "stock": "factory",
+   "delivery": null,
+   "options": [],
+   "note": null,
+   "derivativeId": 28385,
+   "capCode": "AUA520V2 5EPTA",
+   "fetchedAt": "2026-11-30T13:45:47.965Z"
   },
   {
    "source": "aa",
@@ -7002,7 +7002,7 @@
    "note": null,
    "derivativeId": 28385,
    "capCode": "AUA520V2 5EPTA",
-   "fetchedAt": "2026-11-27T12:51:45.901Z"
+   "fetchedAt": "2026-11-30T13:45:48.302Z"
   },
   {
    "source": "aa",
@@ -7030,7 +7030,7 @@
    "note": null,
    "derivativeId": 28384,
    "capCode": "AUA520Q9B5EXTA4",
-   "fetchedAt": "2026-11-27T12:51:45.908Z"
+   "fetchedAt": "2026-11-30T13:45:48.303Z"
   },
   {
    "source": "aa",
@@ -7058,7 +7058,7 @@
    "note": null,
    "derivativeId": 28385,
    "capCode": "AUA520V2 5EPTA",
-   "fetchedAt": "2026-11-27T12:51:46.232Z"
+   "fetchedAt": "2026-11-30T13:45:48.638Z"
   },
   {
    "source": "aa",
@@ -7086,7 +7086,7 @@
    "note": null,
    "derivativeId": 28384,
    "capCode": "AUA520Q9B5EXTA4",
-   "fetchedAt": "2026-11-27T12:51:46.237Z"
+   "fetchedAt": "2026-11-30T13:45:48.644Z"
   },
   {
    "source": "aa",
@@ -7114,7 +7114,7 @@
    "note": null,
    "derivativeId": 28388,
    "capCode": "AUA520TBQ5EXTA4",
-   "fetchedAt": "2026-11-27T12:51:46.584Z"
+   "fetchedAt": "2026-11-30T13:45:48.980Z"
   },
   {
    "source": "aa",
@@ -7142,35 +7142,7 @@
    "note": null,
    "derivativeId": 28389,
    "capCode": "AUA520V9 5EXTA4",
-   "fetchedAt": "2026-11-27T12:51:46.585Z"
-  },
-  {
-   "source": "aa",
-   "modelId": "audi-a5-avant",
-   "url": "https://www.theaa.com/leasing/cars/audi/a5/2-0-tfsi-299-e-quattro-vorsprung-5dr-s-tronic",
-   "make": "Audi",
-   "model": "A5 Avant",
-   "derivative": "2.0 TFSI 299 e Quattro Vorsprung 5dr S tronic",
-   "trim": null,
-   "siteModel": "A5 AVANT",
-   "fuel": "phev",
-   "engine": "2.0",
-   "powerHp": 299,
-   "transmission": "auto",
-   "drive": "awd",
-   "termMonths": 24,
-   "initialMonths": 3,
-   "annualMileage": 10000,
-   "monthlyIncVat": 1020.5,
-   "initialPaymentIncVat": 3061.51,
-   "fees": 299,
-   "stock": "factory",
-   "delivery": null,
-   "options": [],
-   "note": null,
-   "derivativeId": 28389,
-   "capCode": "AUA520V9 5EXTA4",
-   "fetchedAt": "2026-11-27T12:51:46.933Z"
+   "fetchedAt": "2026-11-30T13:45:48.985Z"
   },
   {
    "source": "aa",
@@ -7198,7 +7170,35 @@
    "note": null,
    "derivativeId": 28388,
    "capCode": "AUA520TBQ5EXTA4",
-   "fetchedAt": "2026-11-27T12:51:46.934Z"
+   "fetchedAt": "2026-11-30T13:45:49.321Z"
+  },
+  {
+   "source": "aa",
+   "modelId": "audi-a5-avant",
+   "url": "https://www.theaa.com/leasing/cars/audi/a5/2-0-tfsi-299-e-quattro-vorsprung-5dr-s-tronic",
+   "make": "Audi",
+   "model": "A5 Avant",
+   "derivative": "2.0 TFSI 299 e Quattro Vorsprung 5dr S tronic",
+   "trim": null,
+   "siteModel": "A5 AVANT",
+   "fuel": "phev",
+   "engine": "2.0",
+   "powerHp": 299,
+   "transmission": "auto",
+   "drive": "awd",
+   "termMonths": 24,
+   "initialMonths": 3,
+   "annualMileage": 10000,
+   "monthlyIncVat": 1020.5,
+   "initialPaymentIncVat": 3061.51,
+   "fees": 299,
+   "stock": "factory",
+   "delivery": null,
+   "options": [],
+   "note": null,
+   "derivativeId": 28389,
+   "capCode": "AUA520V9 5EXTA4",
+   "fetchedAt": "2026-11-30T13:45:49.333Z"
   },
   {
    "source": "aa",
@@ -7226,7 +7226,7 @@
    "note": null,
    "derivativeId": 28388,
    "capCode": "AUA520TBQ5EXTA4",
-   "fetchedAt": "2026-11-27T12:51:47.267Z"
+   "fetchedAt": "2026-11-30T13:45:49.654Z"
   },
   {
    "source": "aa",
@@ -7254,7 +7254,7 @@
    "note": null,
    "derivativeId": 28389,
    "capCode": "AUA520V9 5EXTA4",
-   "fetchedAt": "2026-11-27T12:51:47.270Z"
+   "fetchedAt": "2026-11-30T13:45:49.662Z"
   },
   {
    "source": "aa",
@@ -7282,7 +7282,7 @@
    "note": null,
    "derivativeId": 28388,
    "capCode": "AUA520TBQ5EXTA4",
-   "fetchedAt": "2026-11-27T12:51:47.604Z"
+   "fetchedAt": "2026-11-30T13:45:49.987Z"
   },
   {
    "source": "aa",
@@ -7310,35 +7310,7 @@
    "note": null,
    "derivativeId": 28389,
    "capCode": "AUA520V9 5EXTA4",
-   "fetchedAt": "2026-11-27T12:51:47.605Z"
-  },
-  {
-   "source": "aa",
-   "modelId": "audi-a5-avant",
-   "url": "https://www.theaa.com/leasing/cars/audi/a5/2-0-tfsi-299-e-quattro-vorsprung-5dr-s-tronic",
-   "make": "Audi",
-   "model": "A5 Avant",
-   "derivative": "2.0 TFSI 299 e Quattro Vorsprung 5dr S tronic",
-   "trim": null,
-   "siteModel": "A5 AVANT",
-   "fuel": "phev",
-   "engine": "2.0",
-   "powerHp": 299,
-   "transmission": "auto",
-   "drive": "awd",
-   "termMonths": 48,
-   "initialMonths": 1,
-   "annualMileage": 10000,
-   "monthlyIncVat": 810.16,
-   "initialPaymentIncVat": 810.16,
-   "fees": 299,
-   "stock": "factory",
-   "delivery": null,
-   "options": [],
-   "note": null,
-   "derivativeId": 28389,
-   "capCode": "AUA520V9 5EXTA4",
-   "fetchedAt": "2026-11-27T12:51:47.941Z"
+   "fetchedAt": "2026-11-30T13:45:49.994Z"
   },
   {
    "source": "aa",
@@ -7366,7 +7338,35 @@
    "note": null,
    "derivativeId": 28388,
    "capCode": "AUA520TBQ5EXTA4",
-   "fetchedAt": "2026-11-27T12:51:47.942Z"
+   "fetchedAt": "2026-11-30T13:45:50.321Z"
+  },
+  {
+   "source": "aa",
+   "modelId": "audi-a5-avant",
+   "url": "https://www.theaa.com/leasing/cars/audi/a5/2-0-tfsi-299-e-quattro-vorsprung-5dr-s-tronic",
+   "make": "Audi",
+   "model": "A5 Avant",
+   "derivative": "2.0 TFSI 299 e Quattro Vorsprung 5dr S tronic",
+   "trim": null,
+   "siteModel": "A5 AVANT",
+   "fuel": "phev",
+   "engine": "2.0",
+   "powerHp": 299,
+   "transmission": "auto",
+   "drive": "awd",
+   "termMonths": 48,
+   "initialMonths": 1,
+   "annualMileage": 10000,
+   "monthlyIncVat": 810.16,
+   "initialPaymentIncVat": 810.16,
+   "fees": 299,
+   "stock": "factory",
+   "delivery": null,
+   "options": [],
+   "note": null,
+   "derivativeId": 28389,
+   "capCode": "AUA520V9 5EXTA4",
+   "fetchedAt": "2026-11-30T13:45:50.329Z"
   },
   {
    "source": "aa",
@@ -7394,7 +7394,7 @@
    "note": null,
    "derivativeId": 28388,
    "capCode": "AUA520TBQ5EXTA4",
-   "fetchedAt": "2026-11-27T12:51:48.276Z"
+   "fetchedAt": "2026-11-30T13:45:50.654Z"
   },
   {
    "source": "aa",
@@ -7422,7 +7422,7 @@
    "note": null,
    "derivativeId": 28389,
    "capCode": "AUA520V9 5EXTA4",
-   "fetchedAt": "2026-11-27T12:51:48.428Z"
+   "fetchedAt": "2026-11-30T13:45:50.666Z"
   },
   {
    "source": "aa",
@@ -7450,7 +7450,7 @@
    "note": null,
    "derivativeId": 28398,
    "capCode": "AUA520BL25EDTA",
-   "fetchedAt": "2026-11-27T12:51:48.628Z"
+   "fetchedAt": "2026-11-30T13:45:51.002Z"
   },
   {
    "source": "aa",
@@ -7478,7 +7478,7 @@
    "note": null,
    "derivativeId": 28400,
    "capCode": "AUA520Q2B5EDTA4",
-   "fetchedAt": "2026-11-27T12:51:48.781Z"
+   "fetchedAt": "2026-11-30T13:45:51.008Z"
   },
   {
    "source": "aa",
@@ -7506,7 +7506,7 @@
    "note": null,
    "derivativeId": 28398,
    "capCode": "AUA520BL25EDTA",
-   "fetchedAt": "2026-11-27T12:51:48.973Z"
+   "fetchedAt": "2026-11-30T13:45:51.345Z"
   },
   {
    "source": "aa",
@@ -7534,7 +7534,7 @@
    "note": null,
    "derivativeId": 28400,
    "capCode": "AUA520Q2B5EDTA4",
-   "fetchedAt": "2026-11-27T12:51:49.127Z"
+   "fetchedAt": "2026-11-30T13:45:51.353Z"
   },
   {
    "source": "aa",
@@ -7562,7 +7562,7 @@
    "note": null,
    "derivativeId": 28398,
    "capCode": "AUA520BL25EDTA",
-   "fetchedAt": "2026-11-27T12:51:49.305Z"
+   "fetchedAt": "2026-11-30T13:45:51.687Z"
   },
   {
    "source": "aa",
@@ -7590,35 +7590,7 @@
    "note": null,
    "derivativeId": 28400,
    "capCode": "AUA520Q2B5EDTA4",
-   "fetchedAt": "2026-11-27T12:51:49.468Z"
-  },
-  {
-   "source": "aa",
-   "modelId": "audi-a5-avant",
-   "url": "https://www.theaa.com/leasing/cars/audi/a5/2-0-tdi-204-black-edition-5dr-s-tronic",
-   "make": "Audi",
-   "model": "A5 Avant",
-   "derivative": "2.0 TDI 204 Black Edition 5dr S tronic",
-   "trim": null,
-   "siteModel": "A5 DIESEL AVANT",
-   "fuel": "diesel",
-   "engine": "2.0",
-   "powerHp": 204,
-   "transmission": "auto",
-   "drive": null,
-   "termMonths": 36,
-   "initialMonths": 3,
-   "annualMileage": 10000,
-   "monthlyIncVat": 784.4,
-   "initialPaymentIncVat": 2353.21,
-   "fees": 299,
-   "stock": "factory",
-   "delivery": null,
-   "options": [],
-   "note": null,
-   "derivativeId": 28398,
-   "capCode": "AUA520BL25EDTA",
-   "fetchedAt": "2026-11-27T12:51:49.650Z"
+   "fetchedAt": "2026-11-30T13:45:51.688Z"
   },
   {
    "source": "aa",
@@ -7646,7 +7618,7 @@
    "note": null,
    "derivativeId": 28400,
    "capCode": "AUA520Q2B5EDTA4",
-   "fetchedAt": "2026-11-27T12:51:49.803Z"
+   "fetchedAt": "2026-11-30T13:45:52.020Z"
   },
   {
    "source": "aa",
@@ -7662,11 +7634,11 @@
    "powerHp": 204,
    "transmission": "auto",
    "drive": null,
-   "termMonths": 48,
-   "initialMonths": 1,
+   "termMonths": 36,
+   "initialMonths": 3,
    "annualMileage": 10000,
-   "monthlyIncVat": 737.56,
-   "initialPaymentIncVat": 737.56,
+   "monthlyIncVat": 784.4,
+   "initialPaymentIncVat": 2353.21,
    "fees": 299,
    "stock": "factory",
    "delivery": null,
@@ -7674,7 +7646,7 @@
    "note": null,
    "derivativeId": 28398,
    "capCode": "AUA520BL25EDTA",
-   "fetchedAt": "2026-11-27T12:51:49.989Z"
+   "fetchedAt": "2026-11-30T13:45:52.025Z"
   },
   {
    "source": "aa",
@@ -7702,7 +7674,7 @@
    "note": null,
    "derivativeId": 28400,
    "capCode": "AUA520Q2B5EDTA4",
-   "fetchedAt": "2026-11-27T12:51:50.139Z"
+   "fetchedAt": "2026-11-30T13:45:52.354Z"
   },
   {
    "source": "aa",
@@ -7719,10 +7691,10 @@
    "transmission": "auto",
    "drive": null,
    "termMonths": 48,
-   "initialMonths": 3,
+   "initialMonths": 1,
    "annualMileage": 10000,
-   "monthlyIncVat": 708.06,
-   "initialPaymentIncVat": 2124.18,
+   "monthlyIncVat": 737.56,
+   "initialPaymentIncVat": 737.56,
    "fees": 299,
    "stock": "factory",
    "delivery": null,
@@ -7730,7 +7702,7 @@
    "note": null,
    "derivativeId": 28398,
    "capCode": "AUA520BL25EDTA",
-   "fetchedAt": "2026-11-27T12:51:50.322Z"
+   "fetchedAt": "2026-11-30T13:45:52.356Z"
   },
   {
    "source": "aa",
@@ -7758,7 +7730,35 @@
    "note": null,
    "derivativeId": 28400,
    "capCode": "AUA520Q2B5EDTA4",
-   "fetchedAt": "2026-11-27T12:51:50.475Z"
+   "fetchedAt": "2026-11-30T13:45:52.686Z"
+  },
+  {
+   "source": "aa",
+   "modelId": "audi-a5-avant",
+   "url": "https://www.theaa.com/leasing/cars/audi/a5/2-0-tdi-204-black-edition-5dr-s-tronic",
+   "make": "Audi",
+   "model": "A5 Avant",
+   "derivative": "2.0 TDI 204 Black Edition 5dr S tronic",
+   "trim": null,
+   "siteModel": "A5 DIESEL AVANT",
+   "fuel": "diesel",
+   "engine": "2.0",
+   "powerHp": 204,
+   "transmission": "auto",
+   "drive": null,
+   "termMonths": 48,
+   "initialMonths": 3,
+   "annualMileage": 10000,
+   "monthlyIncVat": 708.06,
+   "initialPaymentIncVat": 2124.18,
+   "fees": 299,
+   "stock": "factory",
+   "delivery": null,
+   "options": [],
+   "note": null,
+   "derivativeId": 28398,
+   "capCode": "AUA520BL25EDTA",
+   "fetchedAt": "2026-11-30T13:45:52.690Z"
   },
   {
    "source": "aa",
@@ -7788,7 +7788,7 @@
    "note": null,
    "derivativeId": 28401,
    "capCode": "AUA520TB25EDTA",
-   "fetchedAt": "2026-11-27T12:51:50.671Z"
+   "fetchedAt": "2026-11-30T13:45:53.031Z"
   },
   {
    "source": "aa",
@@ -7818,37 +7818,7 @@
    "note": null,
    "derivativeId": 28403,
    "capCode": "AUA520BQT5EDTA4",
-   "fetchedAt": "2026-11-27T12:51:50.819Z"
-  },
-  {
-   "source": "aa",
-   "modelId": "audi-a5-avant",
-   "url": "https://www.theaa.com/leasing/cars/audi/a5/2-0-tdi-204-black-edition-5dr-s-tronic-tech",
-   "make": "Audi",
-   "model": "A5 Avant",
-   "derivative": "2.0 TDI 204 Black Edition 5dr S tronic [Tech]",
-   "trim": null,
-   "siteModel": "A5 DIESEL AVANT",
-   "fuel": "diesel",
-   "engine": "2.0",
-   "powerHp": 204,
-   "transmission": "auto",
-   "drive": null,
-   "termMonths": 24,
-   "initialMonths": 3,
-   "annualMileage": 10000,
-   "monthlyIncVat": 1002.96,
-   "initialPaymentIncVat": 3008.88,
-   "fees": 299,
-   "stock": "factory",
-   "delivery": null,
-   "options": [
-    "Tech"
-   ],
-   "note": null,
-   "derivativeId": 28401,
-   "capCode": "AUA520TB25EDTA",
-   "fetchedAt": "2026-11-27T12:51:51.019Z"
+   "fetchedAt": "2026-11-30T13:45:53.033Z"
   },
   {
    "source": "aa",
@@ -7878,7 +7848,37 @@
    "note": null,
    "derivativeId": 28403,
    "capCode": "AUA520BQT5EDTA4",
-   "fetchedAt": "2026-11-27T12:51:51.161Z"
+   "fetchedAt": "2026-11-30T13:45:53.380Z"
+  },
+  {
+   "source": "aa",
+   "modelId": "audi-a5-avant",
+   "url": "https://www.theaa.com/leasing/cars/audi/a5/2-0-tdi-204-black-edition-5dr-s-tronic-tech",
+   "make": "Audi",
+   "model": "A5 Avant",
+   "derivative": "2.0 TDI 204 Black Edition 5dr S tronic [Tech]",
+   "trim": null,
+   "siteModel": "A5 DIESEL AVANT",
+   "fuel": "diesel",
+   "engine": "2.0",
+   "powerHp": 204,
+   "transmission": "auto",
+   "drive": null,
+   "termMonths": 24,
+   "initialMonths": 3,
+   "annualMileage": 10000,
+   "monthlyIncVat": 1002.96,
+   "initialPaymentIncVat": 3008.88,
+   "fees": 299,
+   "stock": "factory",
+   "delivery": null,
+   "options": [
+    "Tech"
+   ],
+   "note": null,
+   "derivativeId": 28401,
+   "capCode": "AUA520TB25EDTA",
+   "fetchedAt": "2026-11-30T13:45:53.380Z"
   },
   {
    "source": "aa",
@@ -7908,7 +7908,7 @@
    "note": null,
    "derivativeId": 28401,
    "capCode": "AUA520TB25EDTA",
-   "fetchedAt": "2026-11-27T12:51:51.357Z"
+   "fetchedAt": "2026-11-30T13:45:53.716Z"
   },
   {
    "source": "aa",
@@ -7938,37 +7938,7 @@
    "note": null,
    "derivativeId": 28403,
    "capCode": "AUA520BQT5EDTA4",
-   "fetchedAt": "2026-11-27T12:51:51.501Z"
-  },
-  {
-   "source": "aa",
-   "modelId": "audi-a5-avant",
-   "url": "https://www.theaa.com/leasing/cars/audi/a5/2-0-tdi-204-black-edition-5dr-s-tronic-tech",
-   "make": "Audi",
-   "model": "A5 Avant",
-   "derivative": "2.0 TDI 204 Black Edition 5dr S tronic [Tech]",
-   "trim": null,
-   "siteModel": "A5 DIESEL AVANT",
-   "fuel": "diesel",
-   "engine": "2.0",
-   "powerHp": 204,
-   "transmission": "auto",
-   "drive": null,
-   "termMonths": 36,
-   "initialMonths": 3,
-   "annualMileage": 10000,
-   "monthlyIncVat": 826.92,
-   "initialPaymentIncVat": 2480.76,
-   "fees": 299,
-   "stock": "factory",
-   "delivery": null,
-   "options": [
-    "Tech"
-   ],
-   "note": null,
-   "derivativeId": 28401,
-   "capCode": "AUA520TB25EDTA",
-   "fetchedAt": "2026-11-27T12:51:51.690Z"
+   "fetchedAt": "2026-11-30T13:45:53.723Z"
   },
   {
    "source": "aa",
@@ -7998,7 +7968,7 @@
    "note": null,
    "derivativeId": 28403,
    "capCode": "AUA520BQT5EDTA4",
-   "fetchedAt": "2026-11-27T12:51:51.838Z"
+   "fetchedAt": "2026-11-30T13:45:54.059Z"
   },
   {
    "source": "aa",
@@ -8014,11 +7984,11 @@
    "powerHp": 204,
    "transmission": "auto",
    "drive": null,
-   "termMonths": 48,
-   "initialMonths": 1,
+   "termMonths": 36,
+   "initialMonths": 3,
    "annualMileage": 10000,
-   "monthlyIncVat": 774.46,
-   "initialPaymentIncVat": 774.46,
+   "monthlyIncVat": 826.92,
+   "initialPaymentIncVat": 2480.76,
    "fees": 299,
    "stock": "factory",
    "delivery": null,
@@ -8028,7 +7998,7 @@
    "note": null,
    "derivativeId": 28401,
    "capCode": "AUA520TB25EDTA",
-   "fetchedAt": "2026-11-27T12:51:52.023Z"
+   "fetchedAt": "2026-11-30T13:45:54.060Z"
   },
   {
    "source": "aa",
@@ -8058,7 +8028,37 @@
    "note": null,
    "derivativeId": 28403,
    "capCode": "AUA520BQT5EDTA4",
-   "fetchedAt": "2026-11-27T12:51:52.183Z"
+   "fetchedAt": "2026-11-30T13:45:54.392Z"
+  },
+  {
+   "source": "aa",
+   "modelId": "audi-a5-avant",
+   "url": "https://www.theaa.com/leasing/cars/audi/a5/2-0-tdi-204-black-edition-5dr-s-tronic-tech",
+   "make": "Audi",
+   "model": "A5 Avant",
+   "derivative": "2.0 TDI 204 Black Edition 5dr S tronic [Tech]",
+   "trim": null,
+   "siteModel": "A5 DIESEL AVANT",
+   "fuel": "diesel",
+   "engine": "2.0",
+   "powerHp": 204,
+   "transmission": "auto",
+   "drive": null,
+   "termMonths": 48,
+   "initialMonths": 1,
+   "annualMileage": 10000,
+   "monthlyIncVat": 774.46,
+   "initialPaymentIncVat": 774.46,
+   "fees": 299,
+   "stock": "factory",
+   "delivery": null,
+   "options": [
+    "Tech"
+   ],
+   "note": null,
+   "derivativeId": 28401,
+   "capCode": "AUA520TB25EDTA",
+   "fetchedAt": "2026-11-30T13:45:54.393Z"
   },
   {
    "source": "aa",
@@ -8088,7 +8088,7 @@
    "note": null,
    "derivativeId": 28401,
    "capCode": "AUA520TB25EDTA",
-   "fetchedAt": "2026-11-27T12:51:52.364Z"
+   "fetchedAt": "2026-11-30T13:45:54.724Z"
   },
   {
    "source": "aa",
@@ -8118,35 +8118,7 @@
    "note": null,
    "derivativeId": 28403,
    "capCode": "AUA520BQT5EDTA4",
-   "fetchedAt": "2026-11-27T12:51:52.516Z"
-  },
-  {
-   "source": "aa",
-   "modelId": "audi-a5-avant",
-   "url": "https://www.theaa.com/leasing/cars/audi/a5/2-0-tdi-quattro-204-vorsprung-5dr-s-tronic",
-   "make": "Audi",
-   "model": "A5 Avant",
-   "derivative": "2.0 TDI Quattro 204 Vorsprung 5dr S tronic",
-   "trim": null,
-   "siteModel": "A5 DIESEL AVANT",
-   "fuel": "diesel",
-   "engine": "2.0",
-   "powerHp": 204,
-   "transmission": "auto",
-   "drive": "awd",
-   "termMonths": 24,
-   "initialMonths": 1,
-   "annualMileage": 10000,
-   "monthlyIncVat": 1139.46,
-   "initialPaymentIncVat": 1139.46,
-   "fees": 299,
-   "stock": "factory",
-   "delivery": null,
-   "options": [],
-   "note": null,
-   "derivativeId": 28406,
-   "capCode": "AUA520QV25EDTA4",
-   "fetchedAt": "2026-11-27T12:51:52.710Z"
+   "fetchedAt": "2026-11-30T13:45:54.725Z"
   },
   {
    "source": "aa",
@@ -8176,7 +8148,7 @@
    "note": null,
    "derivativeId": 28675,
    "capCode": "AUA520ST55EPTA",
-   "fetchedAt": "2026-11-27T12:51:52.863Z"
+   "fetchedAt": "2026-11-30T13:45:55.068Z"
   },
   {
    "source": "aa",
@@ -8193,10 +8165,10 @@
    "transmission": "auto",
    "drive": "awd",
    "termMonths": 24,
-   "initialMonths": 3,
+   "initialMonths": 1,
    "annualMileage": 10000,
-   "monthlyIncVat": 1051.81,
-   "initialPaymentIncVat": 3155.44,
+   "monthlyIncVat": 1139.46,
+   "initialPaymentIncVat": 1139.46,
    "fees": 299,
    "stock": "factory",
    "delivery": null,
@@ -8204,7 +8176,7 @@
    "note": null,
    "derivativeId": 28406,
    "capCode": "AUA520QV25EDTA4",
-   "fetchedAt": "2026-11-27T12:51:53.056Z"
+   "fetchedAt": "2026-11-30T13:45:55.074Z"
   },
   {
    "source": "aa",
@@ -8234,7 +8206,7 @@
    "note": null,
    "derivativeId": 28675,
    "capCode": "AUA520ST55EPTA",
-   "fetchedAt": "2026-11-27T12:51:53.226Z"
+   "fetchedAt": "2026-11-30T13:45:55.418Z"
   },
   {
    "source": "aa",
@@ -8250,11 +8222,11 @@
    "powerHp": 204,
    "transmission": "auto",
    "drive": "awd",
-   "termMonths": 36,
-   "initialMonths": 1,
+   "termMonths": 24,
+   "initialMonths": 3,
    "annualMileage": 10000,
-   "monthlyIncVat": 916.62,
-   "initialPaymentIncVat": 916.62,
+   "monthlyIncVat": 1051.81,
+   "initialPaymentIncVat": 3155.44,
    "fees": 299,
    "stock": "factory",
    "delivery": null,
@@ -8262,7 +8234,7 @@
    "note": null,
    "derivativeId": 28406,
    "capCode": "AUA520QV25EDTA4",
-   "fetchedAt": "2026-11-27T12:51:53.394Z"
+   "fetchedAt": "2026-11-30T13:45:55.419Z"
   },
   {
    "source": "aa",
@@ -8292,7 +8264,7 @@
    "note": null,
    "derivativeId": 28675,
    "capCode": "AUA520ST55EPTA",
-   "fetchedAt": "2026-11-27T12:51:53.564Z"
+   "fetchedAt": "2026-11-30T13:45:55.753Z"
   },
   {
    "source": "aa",
@@ -8309,10 +8281,10 @@
    "transmission": "auto",
    "drive": "awd",
    "termMonths": 36,
-   "initialMonths": 3,
+   "initialMonths": 1,
    "annualMileage": 10000,
-   "monthlyIncVat": 868.38,
-   "initialPaymentIncVat": 2605.14,
+   "monthlyIncVat": 916.62,
+   "initialPaymentIncVat": 916.62,
    "fees": 299,
    "stock": "factory",
    "delivery": null,
@@ -8320,7 +8292,7 @@
    "note": null,
    "derivativeId": 28406,
    "capCode": "AUA520QV25EDTA4",
-   "fetchedAt": "2026-11-27T12:51:53.739Z"
+   "fetchedAt": "2026-11-30T13:45:55.753Z"
   },
   {
    "source": "aa",
@@ -8350,7 +8322,7 @@
    "note": null,
    "derivativeId": 28675,
    "capCode": "AUA520ST55EPTA",
-   "fetchedAt": "2026-11-27T12:51:53.894Z"
+   "fetchedAt": "2026-11-30T13:45:56.084Z"
   },
   {
    "source": "aa",
@@ -8366,11 +8338,11 @@
    "powerHp": 204,
    "transmission": "auto",
    "drive": "awd",
-   "termMonths": 48,
-   "initialMonths": 1,
+   "termMonths": 36,
+   "initialMonths": 3,
    "annualMileage": 10000,
-   "monthlyIncVat": 819.89,
-   "initialPaymentIncVat": 819.89,
+   "monthlyIncVat": 868.38,
+   "initialPaymentIncVat": 2605.14,
    "fees": 299,
    "stock": "factory",
    "delivery": null,
@@ -8378,7 +8350,7 @@
    "note": null,
    "derivativeId": 28406,
    "capCode": "AUA520QV25EDTA4",
-   "fetchedAt": "2026-11-27T12:51:54.081Z"
+   "fetchedAt": "2026-11-30T13:45:56.085Z"
   },
   {
    "source": "aa",
@@ -8408,7 +8380,35 @@
    "note": null,
    "derivativeId": 28675,
    "capCode": "AUA520ST55EPTA",
-   "fetchedAt": "2026-11-27T12:51:54.231Z"
+   "fetchedAt": "2026-11-30T13:45:56.418Z"
+  },
+  {
+   "source": "aa",
+   "modelId": "audi-a5-avant",
+   "url": "https://www.theaa.com/leasing/cars/audi/a5/2-0-tdi-quattro-204-vorsprung-5dr-s-tronic",
+   "make": "Audi",
+   "model": "A5 Avant",
+   "derivative": "2.0 TDI Quattro 204 Vorsprung 5dr S tronic",
+   "trim": null,
+   "siteModel": "A5 DIESEL AVANT",
+   "fuel": "diesel",
+   "engine": "2.0",
+   "powerHp": 204,
+   "transmission": "auto",
+   "drive": "awd",
+   "termMonths": 48,
+   "initialMonths": 1,
+   "annualMileage": 10000,
+   "monthlyIncVat": 819.89,
+   "initialPaymentIncVat": 819.89,
+   "fees": 299,
+   "stock": "factory",
+   "delivery": null,
+   "options": [],
+   "note": null,
+   "derivativeId": 28406,
+   "capCode": "AUA520QV25EDTA4",
+   "fetchedAt": "2026-11-30T13:45:56.419Z"
   },
   {
    "source": "aa",
@@ -8436,7 +8436,7 @@
    "note": null,
    "derivativeId": 28406,
    "capCode": "AUA520QV25EDTA4",
-   "fetchedAt": "2026-11-27T12:51:54.422Z"
+   "fetchedAt": "2026-11-30T13:45:56.755Z"
   },
   {
    "source": "aa",
@@ -8466,7 +8466,7 @@
    "note": null,
    "derivativeId": 28675,
    "capCode": "AUA520ST55EPTA",
-   "fetchedAt": "2026-11-27T12:51:54.572Z"
+   "fetchedAt": "2026-11-30T13:45:56.756Z"
   },
   {
    "source": "aa",
@@ -8496,7 +8496,7 @@
    "note": null,
    "derivativeId": 28685,
    "capCode": "AUA5209LT5EXTA4",
-   "fetchedAt": "2026-11-27T12:51:54.768Z"
+   "fetchedAt": "2026-11-30T13:45:57.105Z"
   },
   {
    "source": "aa",
@@ -8526,7 +8526,7 @@
    "note": null,
    "derivativeId": 28686,
    "capCode": "AUA5202LT5EDTA",
-   "fetchedAt": "2026-11-27T12:51:54.916Z"
+   "fetchedAt": "2026-11-30T13:45:57.106Z"
   },
   {
    "source": "aa",
@@ -8556,7 +8556,7 @@
    "note": null,
    "derivativeId": 28685,
    "capCode": "AUA5209LT5EXTA4",
-   "fetchedAt": "2026-11-27T12:51:55.118Z"
+   "fetchedAt": "2026-11-30T13:45:57.458Z"
   },
   {
    "source": "aa",
@@ -8586,37 +8586,7 @@
    "note": null,
    "derivativeId": 28686,
    "capCode": "AUA5202LT5EDTA",
-   "fetchedAt": "2026-11-27T12:51:55.264Z"
-  },
-  {
-   "source": "aa",
-   "modelId": "audi-a5-avant",
-   "url": "https://www.theaa.com/leasing/cars/audi/a5/2-0-tfsi-299-e-quattro-s-line-5dr-s-tronic-tech",
-   "make": "Audi",
-   "model": "A5 Avant",
-   "derivative": "2.0 TFSI 299 e Quattro S line 5dr S Tronic [Tech]",
-   "trim": null,
-   "siteModel": "A5 AVANT",
-   "fuel": "phev",
-   "engine": "2.0",
-   "powerHp": 299,
-   "transmission": "auto",
-   "drive": "awd",
-   "termMonths": 36,
-   "initialMonths": 1,
-   "annualMileage": 10000,
-   "monthlyIncVat": 834.77,
-   "initialPaymentIncVat": 834.77,
-   "fees": 299,
-   "stock": "factory",
-   "delivery": null,
-   "options": [
-    "Tech"
-   ],
-   "note": null,
-   "derivativeId": 28685,
-   "capCode": "AUA5209LT5EXTA4",
-   "fetchedAt": "2026-11-27T12:51:55.459Z"
+   "fetchedAt": "2026-11-30T13:45:57.459Z"
   },
   {
    "source": "aa",
@@ -8646,7 +8616,37 @@
    "note": null,
    "derivativeId": 28686,
    "capCode": "AUA5202LT5EDTA",
-   "fetchedAt": "2026-11-27T12:51:55.605Z"
+   "fetchedAt": "2026-11-30T13:45:57.791Z"
+  },
+  {
+   "source": "aa",
+   "modelId": "audi-a5-avant",
+   "url": "https://www.theaa.com/leasing/cars/audi/a5/2-0-tfsi-299-e-quattro-s-line-5dr-s-tronic-tech",
+   "make": "Audi",
+   "model": "A5 Avant",
+   "derivative": "2.0 TFSI 299 e Quattro S line 5dr S Tronic [Tech]",
+   "trim": null,
+   "siteModel": "A5 AVANT",
+   "fuel": "phev",
+   "engine": "2.0",
+   "powerHp": 299,
+   "transmission": "auto",
+   "drive": "awd",
+   "termMonths": 36,
+   "initialMonths": 1,
+   "annualMileage": 10000,
+   "monthlyIncVat": 834.77,
+   "initialPaymentIncVat": 834.77,
+   "fees": 299,
+   "stock": "factory",
+   "delivery": null,
+   "options": [
+    "Tech"
+   ],
+   "note": null,
+   "derivativeId": 28685,
+   "capCode": "AUA5209LT5EXTA4",
+   "fetchedAt": "2026-11-30T13:45:57.792Z"
   },
   {
    "source": "aa",
@@ -8676,7 +8676,7 @@
    "note": null,
    "derivativeId": 28685,
    "capCode": "AUA5209LT5EXTA4",
-   "fetchedAt": "2026-11-27T12:51:55.801Z"
+   "fetchedAt": "2026-11-30T13:45:58.124Z"
   },
   {
    "source": "aa",
@@ -8706,7 +8706,7 @@
    "note": null,
    "derivativeId": 28686,
    "capCode": "AUA5202LT5EDTA",
-   "fetchedAt": "2026-11-27T12:51:55.937Z"
+   "fetchedAt": "2026-11-30T13:45:58.125Z"
   },
   {
    "source": "aa",
@@ -8736,37 +8736,7 @@
    "note": null,
    "derivativeId": 28685,
    "capCode": "AUA5209LT5EXTA4",
-   "fetchedAt": "2026-11-27T12:51:56.144Z"
-  },
-  {
-   "source": "aa",
-   "modelId": "audi-a5-avant",
-   "url": "https://www.theaa.com/leasing/cars/audi/a5/2-0-tfsi-299-e-quattro-s-line-5dr-s-tronic-tech",
-   "make": "Audi",
-   "model": "A5 Avant",
-   "derivative": "2.0 TFSI 299 e Quattro S line 5dr S Tronic [Tech]",
-   "trim": null,
-   "siteModel": "A5 AVANT",
-   "fuel": "phev",
-   "engine": "2.0",
-   "powerHp": 299,
-   "transmission": "auto",
-   "drive": "awd",
-   "termMonths": 48,
-   "initialMonths": 3,
-   "annualMileage": 10000,
-   "monthlyIncVat": 716.86,
-   "initialPaymentIncVat": 2150.57,
-   "fees": 299,
-   "stock": "factory",
-   "delivery": null,
-   "options": [
-    "Tech"
-   ],
-   "note": null,
-   "derivativeId": 28685,
-   "capCode": "AUA5209LT5EXTA4",
-   "fetchedAt": "2026-11-27T12:51:56.485Z"
+   "fetchedAt": "2026-11-30T13:45:58.458Z"
   },
   {
    "source": "aa",
@@ -8796,37 +8766,7 @@
    "note": null,
    "derivativeId": 28686,
    "capCode": "AUA5202LT5EDTA",
-   "fetchedAt": "2026-11-27T12:51:56.679Z"
-  },
-  {
-   "source": "aa",
-   "modelId": "audi-a5-avant",
-   "url": "https://www.theaa.com/leasing/cars/audi/a5/2-0-tdi-quattro-204-s-line-5dr-s-tronic-tech",
-   "make": "Audi",
-   "model": "A5 Avant",
-   "derivative": "2.0 TDI Quattro 204 S line 5dr S Tronic [Tech]",
-   "trim": null,
-   "siteModel": "A5 DIESEL AVANT",
-   "fuel": "diesel",
-   "engine": "2.0",
-   "powerHp": 204,
-   "transmission": "auto",
-   "drive": "awd",
-   "termMonths": 24,
-   "initialMonths": 1,
-   "annualMileage": 10000,
-   "monthlyIncVat": 1055.64,
-   "initialPaymentIncVat": 1055.64,
-   "fees": 299,
-   "stock": "factory",
-   "delivery": null,
-   "options": [
-    "Tech"
-   ],
-   "note": null,
-   "derivativeId": 28691,
-   "capCode": "AUA5202LT5EDTA4",
-   "fetchedAt": "2026-11-27T12:51:56.827Z"
+   "fetchedAt": "2026-11-30T13:45:58.463Z"
   },
   {
    "source": "aa",
@@ -8856,7 +8796,67 @@
    "note": null,
    "derivativeId": 28686,
    "capCode": "AUA5202LT5EDTA",
-   "fetchedAt": "2026-11-27T12:51:57.011Z"
+   "fetchedAt": "2026-11-30T13:45:58.800Z"
+  },
+  {
+   "source": "aa",
+   "modelId": "audi-a5-avant",
+   "url": "https://www.theaa.com/leasing/cars/audi/a5/2-0-tfsi-299-e-quattro-s-line-5dr-s-tronic-tech",
+   "make": "Audi",
+   "model": "A5 Avant",
+   "derivative": "2.0 TFSI 299 e Quattro S line 5dr S Tronic [Tech]",
+   "trim": null,
+   "siteModel": "A5 AVANT",
+   "fuel": "phev",
+   "engine": "2.0",
+   "powerHp": 299,
+   "transmission": "auto",
+   "drive": "awd",
+   "termMonths": 48,
+   "initialMonths": 3,
+   "annualMileage": 10000,
+   "monthlyIncVat": 716.86,
+   "initialPaymentIncVat": 2150.57,
+   "fees": 299,
+   "stock": "factory",
+   "delivery": null,
+   "options": [
+    "Tech"
+   ],
+   "note": null,
+   "derivativeId": 28685,
+   "capCode": "AUA5209LT5EXTA4",
+   "fetchedAt": "2026-11-30T13:45:58.800Z"
+  },
+  {
+   "source": "aa",
+   "modelId": "audi-a5-avant",
+   "url": "https://www.theaa.com/leasing/cars/audi/a5/2-0-tdi-quattro-204-s-line-5dr-s-tronic-tech",
+   "make": "Audi",
+   "model": "A5 Avant",
+   "derivative": "2.0 TDI Quattro 204 S line 5dr S Tronic [Tech]",
+   "trim": null,
+   "siteModel": "A5 DIESEL AVANT",
+   "fuel": "diesel",
+   "engine": "2.0",
+   "powerHp": 204,
+   "transmission": "auto",
+   "drive": "awd",
+   "termMonths": 24,
+   "initialMonths": 1,
+   "annualMileage": 10000,
+   "monthlyIncVat": 1055.64,
+   "initialPaymentIncVat": 1055.64,
+   "fees": 299,
+   "stock": "factory",
+   "delivery": null,
+   "options": [
+    "Tech"
+   ],
+   "note": null,
+   "derivativeId": 28691,
+   "capCode": "AUA5202LT5EDTA4",
+   "fetchedAt": "2026-11-30T13:45:59.142Z"
   },
   {
    "source": "aa",
@@ -8886,7 +8886,7 @@
    "note": null,
    "derivativeId": 28691,
    "capCode": "AUA5202LT5EDTA4",
-   "fetchedAt": "2026-11-27T12:51:57.176Z"
+   "fetchedAt": "2026-11-30T13:45:59.491Z"
   },
   {
    "source": "aa",
@@ -8916,7 +8916,7 @@
    "note": null,
    "derivativeId": 28691,
    "capCode": "AUA5202LT5EDTA4",
-   "fetchedAt": "2026-11-27T12:51:57.516Z"
+   "fetchedAt": "2026-11-30T13:45:59.833Z"
   },
   {
    "source": "aa",
@@ -8946,7 +8946,7 @@
    "note": null,
    "derivativeId": 28691,
    "capCode": "AUA5202LT5EDTA4",
-   "fetchedAt": "2026-11-27T12:51:57.860Z"
+   "fetchedAt": "2026-11-30T13:46:00.170Z"
   },
   {
    "source": "aa",
@@ -8976,7 +8976,7 @@
    "note": null,
    "derivativeId": 28691,
    "capCode": "AUA5202LT5EDTA4",
-   "fetchedAt": "2026-11-27T12:51:58.193Z"
+   "fetchedAt": "2026-11-30T13:46:00.506Z"
   },
   {
    "source": "aa",
@@ -9006,7 +9006,7 @@
    "note": null,
    "derivativeId": 28691,
    "capCode": "AUA5202LT5EDTA4",
-   "fetchedAt": "2026-11-27T12:51:58.535Z"
+   "fetchedAt": "2026-11-30T13:46:00.842Z"
   }
  ]
 }
